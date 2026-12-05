@@ -12,7 +12,7 @@
        j2n6s200_link_1 and j2n6s200_link_2 at every named configuration, so no configuration
        would be valid. A body obstacle needs an envelope clear of the arm. -->
 <mujoco model="seated_user_fixtures">
-  <compiler angle="radian" meshdir="assets/"/>
+  <compiler angle="radian" meshdir="assets"/>
 
   <asset>
     <material name="skin" specular="0.2" shininess="0.1" rgba="0.72 0.58 0.47 0.8"/>
@@ -23,10 +23,10 @@
 
   <worldbody>
     <body name="user_body" pos="0 0 0.4612">
-      <geom name="body_safety_envelope" type="mesh" contype="0" conaffinity="0" group="3" material="body_safety" mesh="body_collision"/>
+      <geom name="body_safety_envelope" pos="1.66533e-16 2.77556e-16 3.29597e-17" type="mesh" contype="0" conaffinity="0" group="3" material="body_safety" mesh="body_collision"/>
     </body>
     <body name="head" pos="0.269 0.34 1.3112" quat="0.716409 -0.0626772 -0.0626772 -0.692027">
-      <geom name="head_visual" type="mesh" contype="0" conaffinity="0" group="2" material="skin" mesh="tom"/>
+      <geom name="head_visual" pos="4.44089e-16 3.88958e-18 -9.36751e-17" type="mesh" contype="0" conaffinity="0" group="2" material="skin" mesh="tom"/>
       <geom name="head_collision" size="0.137 0.133 0.207" pos="-0.12 0 0.014" type="box" group="3" rgba="0.7 0.5 0.4 0.15"/>
       <geom name="face_wall_geom" size="0.005 0.225 0.2" pos="0.15 0 0" type="box" contype="0" conaffinity="0" group="3" rgba="1 0.3 0.3 0.1"/>
       <site name="mouth" size="0.001" pos="0.02 0 0"/>

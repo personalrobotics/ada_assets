@@ -22,7 +22,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        python-version: ["3.10", "3.11", "3.12"]
+        python-version: ["3.11", "3.12", "3.13"]
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
 
@@ -83,7 +83,7 @@ jobs:
         working-directory: ${{ runner.temp }}
         run: |
           uv venv --python 3.12 wheel-env
-          uv pip install --python wheel-env "$(ls "$GITHUB_WORKSPACE"/dist/*.whl)" "mujoco==3.14.0"
+          uv pip install --python wheel-env "$(ls "$GITHUB_WORKSPACE"/dist/*.whl)" "mujoco==4.0.1"
           wheel-env/bin/python - "$GITHUB_WORKSPACE/src/ada_assets/models" <<'PY'
           import pathlib, sys, tempfile
           import ada_assets
@@ -103,7 +103,7 @@ jobs:
         run: |
           for package in src/ada_assets src/ada_assets/models; do
             uvx --python 3.12 \
-              --from "git+https://github.com/personalrobotics/ssrobot@90676c05772488c1448decfc20a23ddab0adf9e1" \
+              --from "git+https://github.com/personalrobotics/ssrobot@f0827bff1bc3a0fcec6c252cae0834cb6d986274" \
               ssrobot doctor "$package" --wheel "$(ls dist/*.whl)"
           done
 
