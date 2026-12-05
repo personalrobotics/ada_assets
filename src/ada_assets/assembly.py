@@ -355,6 +355,12 @@ GENERATED = {
 }
 
 
+def _zero_pos(attribute: re.Match) -> str:
+    """A pos attribute as written, or ``pos="0 0 0"`` when every component is round-off."""
+    values = [float(v) for v in attribute.group(1).split()]
+    return ' pos="0 0 0"' if all(abs(v) < 1e-12 for v in values) else attribute.group(0)
+
+
 def _generated_xml(spec: mujoco.MjSpec, name: str, note: str = "") -> str:
     spec.modelname = name
     spec.meshdir = "assets"
@@ -365,11 +371,14 @@ def _generated_xml(spec: mujoco.MjSpec, name: str, note: str = "") -> str:
     #   differs by platform. Both are the defaults, so drop them from the worldbody's
     #   bodies, geoms, sites, cameras, and frames, where they are optional. (An inertial
     #   requires its pos.) No default class sets a pose these could be overriding.
+    # - MuJoCo 4 writes a mesh geom's position as what is left of centring its mesh, round-
+    #   off of about 1e-15 m whose last bits differ by platform. A position under 1e-12 m in
+    #   every component is that zero, so it is dropped the same way.
     xml = re.sub(r' content_type="[^"]*"', "", spec.to_xml())
     head, body = xml.split("<worldbody>", 1)
     body = re.sub(
         r"<(body|geom|site|camera|frame)\b[^>]*>",
-        lambda tag: re.sub(r' (pos="0 0 0"|quat="1 0 0 0")', "", tag.group(0)),
+        lambda tag: re.sub(r' (pos="0 0 0"|quat="1 0 0 0")', "", re.sub(r' pos="([^"]*)"', _zero_pos, tag.group(0))),
         body,
     )
     return GENERATED_HEADER + note + " -->\n" + head + "<worldbody>" + body

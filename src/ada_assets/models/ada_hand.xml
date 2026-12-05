@@ -112,44 +112,44 @@
   <worldbody>
     <body name="wheelchair_base" pos="0 0 0.4612">
       <geom name="wheelchair_visual" type="mesh" contype="0" conaffinity="0" group="2" material="wheelchair_metal" mesh="wheelchair"/>
-      <geom class="wheelchair_collision" pos="-1.83187e-15 -4.10783e-15 -3.55271e-15" mesh="wheelchair_collision_00"/>
-      <geom class="wheelchair_collision" pos="-2.16493e-15 -4.10783e-15 -1.63758e-15" mesh="wheelchair_collision_01"/>
-      <geom class="wheelchair_collision" pos="-7.21645e-16 -1.88738e-15 -1.88738e-15" mesh="wheelchair_collision_02"/>
-      <geom class="wheelchair_collision" pos="-1.38778e-15 -3.33067e-15 -4.32987e-15" mesh="wheelchair_collision_03"/>
-      <geom class="wheelchair_collision" pos="-2.9976e-15 -1.94289e-15 -1.83187e-15" mesh="wheelchair_collision_04"/>
-      <geom class="wheelchair_collision" pos="-2.16493e-15 -2.88658e-15 -3.40006e-16" mesh="wheelchair_collision_05"/>
-      <geom class="wheelchair_collision" pos="-2.498e-15 -3.9968e-15 2.38698e-15" mesh="wheelchair_collision_06"/>
-      <geom class="wheelchair_collision" pos="-2.22045e-15 -4.66294e-15 -2.77556e-15" mesh="wheelchair_collision_07"/>
-      <geom class="wheelchair_collision" pos="2.28983e-16 -3.05311e-15 -2.38698e-15" mesh="wheelchair_collision_08"/>
-      <geom class="wheelchair_collision" pos="-2.498e-15 -6.10623e-16 -5.27356e-16" mesh="wheelchair_collision_09"/>
-      <geom class="wheelchair_collision" pos="-1.44329e-15 -1.88738e-15 5.13478e-16" mesh="wheelchair_collision_10"/>
-      <geom class="wheelchair_collision" pos="-5.20417e-18 -1.66533e-16 2.77556e-16" mesh="wheelchair_collision_11"/>
-      <geom class="wheelchair_collision" pos="-1.59595e-16 -1.66533e-16 6.66134e-16" mesh="wheelchair_collision_12"/>
-      <geom class="wheelchair_collision" pos="-1.72085e-15 -7.97973e-17 1.45717e-16" mesh="wheelchair_collision_13"/>
+      <geom class="wheelchair_collision" mesh="wheelchair_collision_00"/>
+      <geom class="wheelchair_collision" mesh="wheelchair_collision_01"/>
+      <geom class="wheelchair_collision" mesh="wheelchair_collision_02"/>
+      <geom class="wheelchair_collision" mesh="wheelchair_collision_03"/>
+      <geom class="wheelchair_collision" mesh="wheelchair_collision_04"/>
+      <geom class="wheelchair_collision" mesh="wheelchair_collision_05"/>
+      <geom class="wheelchair_collision" mesh="wheelchair_collision_06"/>
+      <geom class="wheelchair_collision" mesh="wheelchair_collision_07"/>
+      <geom class="wheelchair_collision" mesh="wheelchair_collision_08"/>
+      <geom class="wheelchair_collision" mesh="wheelchair_collision_09"/>
+      <geom class="wheelchair_collision" mesh="wheelchair_collision_10"/>
+      <geom class="wheelchair_collision" mesh="wheelchair_collision_11"/>
+      <geom class="wheelchair_collision" mesh="wheelchair_collision_12"/>
+      <geom class="wheelchair_collision" mesh="wheelchair_collision_13"/>
       <geom class="wheelchair_collision" mesh="wheelchair_collision_14"/>
-      <geom class="wheelchair_collision" pos="-2.83107e-15 -1.9984e-15 5.68989e-16" mesh="wheelchair_collision_15"/>
-      <geom class="wheelchair_collision" pos="-3.10862e-15 -3.33067e-16 6.245e-16" mesh="wheelchair_collision_16"/>
-      <geom class="wheelchair_collision" pos="-2.84495e-16 -1.9984e-15 4.996e-16" mesh="wheelchair_collision_17"/>
-      <geom class="wheelchair_collision" pos="-2.22045e-16 -3.46945e-16 6.52256e-16" mesh="wheelchair_collision_18"/>
-      <geom class="wheelchair_collision" pos="-1.4988e-15 -3.33067e-15 1.44329e-15" mesh="wheelchair_collision_19"/>
-      <geom class="wheelchair_collision" pos="-8.32667e-16 -9.71445e-17 4.44089e-16" mesh="wheelchair_collision_20"/>
-      <geom class="wheelchair_collision" pos="-2.498e-15 -7.21645e-16 3.16414e-15" mesh="wheelchair_collision_21"/>
-      <geom class="wheelchair_collision" pos="-2.33147e-15 -3.66374e-15 1.30451e-15" mesh="wheelchair_collision_22"/>
-      <geom class="wheelchair_collision" pos="-3.88578e-16 -6.66134e-16 3.88578e-16" mesh="wheelchair_collision_23"/>
-      <geom class="wheelchair_collision" pos="-5.13478e-16 -3.77476e-15 1.33227e-15" mesh="wheelchair_collision_24"/>
+      <geom class="wheelchair_collision" mesh="wheelchair_collision_15"/>
+      <geom class="wheelchair_collision" mesh="wheelchair_collision_16"/>
+      <geom class="wheelchair_collision" mesh="wheelchair_collision_17"/>
+      <geom class="wheelchair_collision" mesh="wheelchair_collision_18"/>
+      <geom class="wheelchair_collision" mesh="wheelchair_collision_19"/>
+      <geom class="wheelchair_collision" mesh="wheelchair_collision_20"/>
+      <geom class="wheelchair_collision" mesh="wheelchair_collision_21"/>
+      <geom class="wheelchair_collision" mesh="wheelchair_collision_22"/>
+      <geom class="wheelchair_collision" mesh="wheelchair_collision_23"/>
+      <geom class="wheelchair_collision" mesh="wheelchair_collision_24"/>
       <geom class="wheelchair_collision" mesh="wheelchair_collision_25"/>
-      <geom class="wheelchair_collision" pos="-6.10623e-16 -3.33067e-15 1.249e-15" mesh="wheelchair_collision_26"/>
-      <geom class="wheelchair_collision" pos="-1.66533e-15 -1.13798e-15 1.27676e-15" mesh="wheelchair_collision_27"/>
-      <geom class="wheelchair_collision" pos="-2.27596e-15 -4.78784e-16 1.97065e-15" mesh="wheelchair_collision_28"/>
-      <geom class="wheelchair_collision" pos="-3.42608e-17 -4.09395e-16 2.10942e-15" mesh="wheelchair_collision_29"/>
-      <geom class="wheelchair_collision" pos="-1.48536e-17 -2.01228e-16 1.9984e-15" mesh="wheelchair_collision_30"/>
-      <geom class="wheelchair_collision" pos="1.51788e-18 -8.32667e-17 8.88178e-16" mesh="wheelchair_collision_31"/>
-      <geom class="wheelchair_collision" pos="-4.16334e-17 -3.33067e-16 1.66533e-16" mesh="wheelchair_collision_32"/>
-      <geom class="wheelchair_collision" pos="-8.32667e-17 -6.66134e-16 3.33067e-16" mesh="wheelchair_collision_33"/>
-      <geom class="wheelchair_collision" pos="-2.10942e-15 -1.45717e-16 1.05471e-15" mesh="wheelchair_collision_34"/>
-      <geom class="wheelchair_collision" pos="-2.22045e-15 -1.73472e-16 1.02696e-15" mesh="wheelchair_collision_35"/>
+      <geom class="wheelchair_collision" mesh="wheelchair_collision_26"/>
+      <geom class="wheelchair_collision" mesh="wheelchair_collision_27"/>
+      <geom class="wheelchair_collision" mesh="wheelchair_collision_28"/>
+      <geom class="wheelchair_collision" mesh="wheelchair_collision_29"/>
+      <geom class="wheelchair_collision" mesh="wheelchair_collision_30"/>
+      <geom class="wheelchair_collision" mesh="wheelchair_collision_31"/>
+      <geom class="wheelchair_collision" mesh="wheelchair_collision_32"/>
+      <geom class="wheelchair_collision" mesh="wheelchair_collision_33"/>
+      <geom class="wheelchair_collision" mesh="wheelchair_collision_34"/>
+      <geom class="wheelchair_collision" mesh="wheelchair_collision_35"/>
       <geom class="wheelchair_collision" mesh="wheelchair_collision_36"/>
-      <geom class="wheelchair_collision" pos="-1.66533e-15 -1.04083e-16 1.27676e-15" mesh="wheelchair_collision_37"/>
+      <geom class="wheelchair_collision" mesh="wheelchair_collision_37"/>
       <site name="arm_attachment_site" size="0.01" pos="-0.02 0.02 0.05" group="4" rgba="0 0 1 0.3"/>
       <frame pos="-0.02 0.02 0.05">
         <body name="j2n6s200_link_base" childclass="jaco2">
@@ -166,15 +166,15 @@
             <body name="j2n6s200_link_2" pos="0 0.0016 -0.11875" quat="0 0 -0.707107 0.707107" gravcomp="1">
               <inertial pos="0 -0.2065 -0.01" quat="0.707107 0.707107 0 0" mass="0.99" diaginertia="0.0105022 0.0105022 0.000792"/>
               <joint name="j2n6s200_joint_2" range="0.820305 5.46288" armature="0.1" limited="true"/>
-              <geom class="jaco2_visual" pos="2.64274e-18 1.08247e-15 1.21431e-16" material="carbon_fiber" mesh="arm"/>
+              <geom class="jaco2_visual" material="carbon_fiber" mesh="arm"/>
               <geom class="jaco2_ring" material="brushed_aluminum" mesh="ring_big"/>
-              <geom class="jaco2_collision" pos="2.64274e-18 1.08247e-15 1.21431e-16" mesh="arm"/>
+              <geom class="jaco2_collision" mesh="arm"/>
               <body name="j2n6s200_link_3" pos="0 -0.41 0" quat="0 0 1 0" gravcomp="1">
                 <inertial pos="0 0.081 -0.0086" quat="0.707107 0.707107 0 0" mass="0.6763" diaginertia="0.00142022 0.00142022 0.000304335"/>
                 <joint name="j2n6s200_joint_3" range="0.331613 5.95157" armature="0.1" limited="true"/>
-                <geom class="jaco2_visual" pos="-2.3988e-18 -5.55112e-16 1.17961e-16" material="carbon_fiber" mesh="forearm"/>
+                <geom class="jaco2_visual" material="carbon_fiber" mesh="forearm"/>
                 <geom class="jaco2_ring" material="brushed_aluminum" mesh="ring_big"/>
-                <geom class="jaco2_collision" pos="-2.3988e-18 -5.55112e-16 1.17961e-16" mesh="forearm"/>
+                <geom class="jaco2_collision" mesh="forearm"/>
                 <body name="j2n6s200_link_4" pos="0 0.2073 -0.0114" quat="0 0 -0.707107 0.707107" gravcomp="1">
                   <inertial pos="0 -0.037 -0.0642" quat="0.5 0.5 -0.5 0.5" mass="0.426367" diaginertia="0.0001428 7.73497e-05 7.73497e-05"/>
                   <joint name="j2n6s200_joint_4" armature="0.1"/>
@@ -230,12 +230,12 @@
                           <geom class="camera/camera_collision" mesh="camera/nano_arm_mount"/>
                           <body name="camera/enclosure_bottom" pos="0.0412 -0.0218 0.026" quat="0.707107 0 0 0.707107" gravcomp="1">
                             <inertial pos="0.0546451 0.0472161 0.00043655" quat="0.0251814 0.70442 0.0302001 0.708694" mass="0.04" diaginertia="0.000116633 8.29642e-05 4.1023e-05"/>
-                            <geom class="camera/camera_visual" pos="-5.20417e-16 -4.3715e-16 -2.86229e-17" material="camera/cam_abs_black" mesh="camera/enclosure_bottom"/>
-                            <geom class="camera/camera_collision" pos="-5.20417e-16 -4.3715e-16 -2.86229e-17" mesh="camera/enclosure_bottom"/>
+                            <geom class="camera/camera_visual" material="camera/cam_abs_black" mesh="camera/enclosure_bottom"/>
+                            <geom class="camera/camera_collision" mesh="camera/enclosure_bottom"/>
                             <body name="camera/jetson_nano" pos="0.0105 0.014 -0.0015" gravcomp="1">
                               <inertial pos="0.0435615 0.0250271 0.0091247" quat="-0.0531639 0.709897 0.0878183 0.696784" mass="0.142" diaginertia="0.000172908 0.000102125 7.64228e-05"/>
-                              <geom class="camera/camera_visual" pos="-2.84495e-16 -1.49186e-16 -7.11237e-17" material="camera/cam_pcb_green" mesh="camera/jetson_nano"/>
-                              <geom class="camera/camera_collision" pos="-2.84495e-16 -1.49186e-16 -7.11237e-17" mesh="camera/jetson_nano"/>
+                              <geom class="camera/camera_visual" material="camera/cam_pcb_green" mesh="camera/jetson_nano"/>
+                              <geom class="camera/camera_collision" mesh="camera/jetson_nano"/>
                             </body>
                             <body name="camera/front_stabilizer" pos="0.1063 0.0493 -0.0363" quat="0.707107 0 0 0.707107" gravcomp="1">
                               <inertial pos="-0.008107 -0.000955 0.02045" quat="0.119533 0.69694 0.119531 0.696922" mass="0.0198" diaginertia="1.19132e-05 1.18807e-05 7.4776e-07"/>
@@ -244,8 +244,8 @@
                             </body>
                             <body name="camera/enclosure_top" pos="0.009925 0.04099 0.05442" quat="0 -0.991894 0 0.127065" gravcomp="1">
                               <inertial pos="0.041228 0.006275 0.016379" quat="0.00689698 0.752663 0.0138772 0.658223" mass="0.046" diaginertia="0.000127661 8.55749e-05 5.81854e-05"/>
-                              <geom class="camera/camera_visual" pos="-3.53884e-16 4.87891e-18 -1.38778e-16" material="camera/cam_abs_black" mesh="camera/enclosure_top"/>
-                              <geom class="camera/camera_collision" pos="-3.53884e-16 4.87891e-18 -1.38778e-16" mesh="camera/enclosure_top"/>
+                              <geom class="camera/camera_visual" material="camera/cam_abs_black" mesh="camera/enclosure_top"/>
+                              <geom class="camera/camera_collision" mesh="camera/enclosure_top"/>
                               <body name="camera/camera_mount" pos="-0.0132 0 -0.022" quat="0.707107 0 0.707107 0" gravcomp="1">
                                 <inertial pos="-0.007986 0 0.010064" quat="0.577923 0.577919 -0.407443 0.407437" mass="0.004" diaginertia="2.99053e-06 2.75547e-06 5.528e-07"/>
                                 <geom class="camera/camera_visual" material="camera/cam_abs_black" mesh="camera/camera_back_mount"/>
