@@ -1,16 +1,16 @@
 {
   "robot": "ada",
   "provenance": {
-    "ssrobot_commit": "ce33e8f1e667992175bb0fa58150a6088b63fd87",
+    "ssrobot_commit": "f0827bff1bc3a0fcec6c252cae0834cb6d986274",
     "ssrobot_clean": true,
     "script": "scripts/calibrate_rest.py",
     "repository": "personalrobotics/ada_assets",
-    "commit": "efeeb63a48a094d952245837a85251f765e8f7ab",
-    "archive_sha256": "d2345bb81b75d4f307bf7eb7e2dbc26c114329ef1abba5f80294ad2dd622956e",
+    "commit": "f3309573fc9fd2e83f0d00197f972da930e341ea",
+    "archive_sha256": "530beb8d0879872bf2678051e3504587f05eff013eafa86e73d5865dac3c4532",
     "python": "3.14.7",
     "platform": "macOS-26.6.2-arm64-arm-64bit-Mach-O",
     "machine": "arm64",
-    "mujoco": "3.14.0",
+    "mujoco": "4.0.1",
     "numpy": "2.5.3",
     "numpy_blas": {
       "name": "accelerate",
@@ -50,7 +50,7 @@
           9.587379924285257e-05,
           9.587379924285257e-05
         ],
-        "source": "MuJoCo source's values: variation declared per joint ([9.587379924285257e-05, 9.587379924285257e-05, 9.587379924285257e-05, 9.587379924285257e-05, 9.587379924285257e-05, 9.587379924285257e-05]), the bound on what counts as still; dwell one tick longer than the longest interval that looked still and then moved, 376000000 ns, judged from each trajectory's end; measured by ssrobot scripts/calibrate_rest.py at ssrobot ebecbcb5f810 on personalrobotics/ada_assets@55a02bdb43be; the hardware is unmeasured; evidence/mujoco-rest.json sha256 bd059c9c0613799339f49aed981645fb06feb6d02e92183dd608979c6ca4b2e9"
+        "source": "MuJoCo source's values: variation declared per joint ([9.587379924285257e-05, 9.587379924285257e-05, 9.587379924285257e-05, 9.587379924285257e-05, 9.587379924285257e-05, 9.587379924285257e-05]), the bound on what counts as still; dwell one tick longer than the longest interval that looked still and then moved, 376000000 ns, judged from each trajectory's end; measured by ssrobot scripts/calibrate_rest.py at ssrobot ce33e8f1e667 on personalrobotics/ada_assets@efeeb63a48a0; the hardware is unmeasured; evidence/mujoco-rest.json sha256 ab79773309c53d74dcc5dcab80137a035d20be8eb99cf961433e003652a98916"
       },
       "criteria": {
         "max_gap_ns": 2000000,
@@ -63,13 +63,35 @@
           9.587379924285257e-05,
           9.587379924285257e-05
         ],
-        "source": "MuJoCo source's values: variation declared per joint ([9.587379924285257e-05, 9.587379924285257e-05, 9.587379924285257e-05, 9.587379924285257e-05, 9.587379924285257e-05, 9.587379924285257e-05]), the bound on what counts as still; dwell one tick longer than the longest interval that looked still and then moved, 376000000 ns, judged from each trajectory's end; measured by ssrobot scripts/calibrate_rest.py at ssrobot ce33e8f1e667 on personalrobotics/ada_assets@efeeb63a48a0; the hardware is unmeasured"
+        "source": "MuJoCo source's values: variation declared per joint ([9.587379924285257e-05, 9.587379924285257e-05, 9.587379924285257e-05, 9.587379924285257e-05, 9.587379924285257e-05, 9.587379924285257e-05]), the bound on what counts as still; dwell one tick longer than the longest interval that looked still and then moved, 376000000 ns, judged from each trajectory's end; measured by ssrobot scripts/calibrate_rest.py at ssrobot f0827bff1bc3 on personalrobotics/ada_assets@f3309573fc9f; the hardware is unmeasured"
       },
       "longest_false_still": {
         "span_ns": 376000000,
         "from_ns": 4714000000,
         "to_ns": 5090000000
       },
+      "sets": {
+        "unloaded": {
+          "trials": 32,
+          "judged": 28,
+          "longest_span_ns": 376000000,
+          "dwell_ns": 378000000,
+          "longest_in": [
+            {
+              "set": "unloaded",
+              "index": 5,
+              "name": "keyframe/pause"
+            }
+          ]
+        }
+      },
+      "determined_by": [
+        {
+          "set": "unloaded",
+          "index": 5,
+          "name": "keyframe/pause"
+        }
+      ],
       "summary": {
         "trials": 32,
         "judged": 28,
@@ -83,6 +105,8 @@
       },
       "trials": [
         {
+          "set": "unloaded",
+          "index": 0,
           "name": "keyframe/reach_toward_middle",
           "describe": "every joint 0.4 rad (0.1 m) toward mid-range",
           "legs": [
@@ -104,6 +128,7 @@
             "ended_ns": 4002000000
           },
           "end_ns": 4000000000,
+          "invalid": [],
           "valid": true,
           "out_of_envelope": false,
           "judged": true,
@@ -118,18 +143,20 @@
             "fired_ns": 4554000000,
             "delay_ns": 552000000,
             "range_after": [
-              9.357560738454396e-05,
-              6.643112524873374e-05,
-              2.063205419799985e-05,
-              7.274720335459506e-06,
-              1.2600017153044374e-05,
-              1.3005157044609916e-06
+              9.357683314759058e-05,
+              6.642931903932947e-05,
+              2.063518847839063e-05,
+              7.274492437758795e-06,
+              1.2600422826775093e-05,
+              1.3004273088368379e-06
             ],
             "stays_within": true,
             "passed": true
           }
         },
         {
+          "set": "unloaded",
+          "index": 1,
           "name": "keyframe/reach_away",
           "describe": "every joint 0.25 rad (0.0625 m) away from mid-range",
           "legs": [
@@ -151,6 +178,7 @@
             "ended_ns": 3502000000
           },
           "end_ns": 3500000000,
+          "invalid": [],
           "valid": true,
           "out_of_envelope": false,
           "judged": true,
@@ -165,18 +193,20 @@
             "fired_ns": 4060000000,
             "delay_ns": 558000000,
             "range_after": [
-              9.443494588934342e-05,
-              7.644930658390336e-05,
-              5.484454522808324e-06,
-              1.8804570354191696e-06,
-              4.325587374620632e-06,
-              2.0050655358261338e-07
+              9.443571416101193e-05,
+              7.645121831423296e-05,
+              5.480703735516457e-06,
+              1.8799342971220767e-06,
+              4.324196493654675e-06,
+              2.004889576578961e-07
             ],
             "stays_within": true,
             "passed": true
           }
         },
         {
+          "set": "unloaded",
+          "index": 2,
           "name": "keyframe/out_and_back",
           "describe": "every joint 0.4 rad (0.1 m) out and back over 3 s",
           "legs": [
@@ -198,6 +228,7 @@
             "ended_ns": 6002000000
           },
           "end_ns": 6000000000,
+          "invalid": [],
           "valid": true,
           "out_of_envelope": false,
           "judged": true,
@@ -212,18 +243,20 @@
             "fired_ns": 6556000000,
             "delay_ns": 554000000,
             "range_after": [
-              9.446976052274181e-05,
-              8.442321750967707e-05,
-              6.011730933508375e-06,
-              4.64692755297591e-06,
-              1.4237734138999869e-05,
-              1.4450754903805318e-06
+              9.447051340760737e-05,
+              8.442369212291467e-05,
+              6.011805167183137e-06,
+              4.6466614831430775e-06,
+              1.423764284519402e-05,
+              1.445085319629058e-06
             ],
             "stays_within": true,
             "passed": true
           }
         },
         {
+          "set": "unloaded",
+          "index": 3,
           "name": "keyframe/out_and_back_fast",
           "describe": "every joint 0.15 rad out and back, at half the limits",
           "legs": [
@@ -245,6 +278,7 @@
             "ended_ns": 3502000000
           },
           "end_ns": 3500000000,
+          "invalid": [],
           "valid": true,
           "out_of_envelope": false,
           "judged": true,
@@ -259,18 +293,20 @@
             "fired_ns": 4110000000,
             "delay_ns": 608000000,
             "range_after": [
-              9.569828898325916e-05,
-              8.12580911309091e-05,
-              1.3105144727354467e-05,
-              4.281286654972405e-06,
-              1.7644922521042883e-05,
-              1.91527289583604e-06
+              9.56996120464737e-05,
+              8.125876037379243e-05,
+              1.3105543902935946e-05,
+              4.280952748736411e-06,
+              1.7645150038270163e-05,
+              1.915323052270601e-06
             ],
             "stays_within": true,
             "passed": true
           }
         },
         {
+          "set": "unloaded",
+          "index": 4,
           "name": "keyframe/slow_creep",
           "describe": "every joint 0.01 rad (2.5 mm) over 5 s",
           "legs": [
@@ -292,6 +328,7 @@
             "ended_ns": 7002000000
           },
           "end_ns": 7000000000,
+          "invalid": [],
           "valid": true,
           "out_of_envelope": true,
           "judged": false,
@@ -306,18 +343,20 @@
             "fired_ns": 7382000000,
             "delay_ns": 380000000,
             "range_after": [
-              7.385091973732827e-06,
-              7.2322344797370874e-06,
-              2.5383975506554357e-06,
-              2.1748310121694203e-06,
-              1.3014054335847014e-06,
-              1.3443612342234346e-06
+              7.385092237965907e-06,
+              7.232234591203479e-06,
+              2.538397146700788e-06,
+              2.1748302341251247e-06,
+              1.3013867054545436e-06,
+              1.3443607683738534e-06
             ],
             "stays_within": true,
             "passed": true
           }
         },
         {
+          "set": "unloaded",
+          "index": 5,
           "name": "keyframe/pause",
           "describe": "every joint 0.2 rad, a 0.5 s pause, then 0.2 rad more",
           "legs": [
@@ -363,6 +402,7 @@
             "ended_ns": 4502000000
           },
           "end_ns": 4500000000,
+          "invalid": [],
           "valid": true,
           "out_of_envelope": false,
           "judged": true,
@@ -377,18 +417,20 @@
             "fired_ns": 5094000000,
             "delay_ns": 592000000,
             "range_after": [
-              9.281831123697515e-05,
-              5.6845067563759955e-05,
-              2.691658533449104e-05,
-              6.8269271524812325e-06,
-              1.2822293488173875e-05,
-              1.4684725829217093e-06
+              9.281887623657781e-05,
+              5.684480076828535e-05,
+              2.6912420981628493e-05,
+              6.8276106368614364e-06,
+              1.2823901004446747e-05,
+              1.468467632936843e-06
             ],
             "stays_within": true,
             "passed": true
           }
         },
         {
+          "set": "unloaded",
+          "index": 6,
           "name": "keyframe/single_first",
           "describe": "j2n6s200_joint_1 alone 0.4 rad (0.1 m) out and back",
           "legs": [
@@ -410,6 +452,7 @@
             "ended_ns": 6002000000
           },
           "end_ns": 6000000000,
+          "invalid": [],
           "valid": true,
           "out_of_envelope": false,
           "judged": true,
@@ -424,18 +467,20 @@
             "fired_ns": 6558000000,
             "delay_ns": 556000000,
             "range_after": [
-              9.440625214351961e-05,
-              1.0060131825362362e-06,
-              8.986809038602495e-07,
-              5.6113372561839014e-06,
-              7.345238465850112e-06,
-              4.505875328408848e-08
+              9.440691140016888e-05,
+              1.005734687531401e-06,
+              8.987205233901285e-07,
+              5.6109142194671335e-06,
+              7.344835992573184e-06,
+              4.506371831247691e-08
             ],
             "stays_within": true,
             "passed": true
           }
         },
         {
+          "set": "unloaded",
+          "index": 7,
           "name": "keyframe/single_last",
           "describe": "j2n6s200_joint_6 alone 0.4 rad out and back",
           "legs": [
@@ -457,6 +502,7 @@
             "ended_ns": 5002000000
           },
           "end_ns": 5000000000,
+          "invalid": [],
           "valid": true,
           "out_of_envelope": false,
           "judged": true,
@@ -471,18 +517,20 @@
             "fired_ns": 5420000000,
             "delay_ns": 418000000,
             "range_after": [
-              4.853826496287184e-07,
-              9.905977586655013e-06,
-              1.1522069603642215e-05,
-              6.0184528660300884e-05,
-              3.0152462685284487e-05,
-              8.791860725865241e-05
+              4.8544616948476e-07,
+              9.905999106329944e-06,
+              1.1522060797464206e-05,
+              6.018462904666677e-05,
+              3.0152326496113435e-05,
+              8.791861331214346e-05
             ],
             "stays_within": true,
             "passed": true
           }
         },
         {
+          "set": "unloaded",
+          "index": 8,
           "name": "staging/reach_toward_middle",
           "describe": "every joint 0.4 rad (0.1 m) toward mid-range",
           "legs": [
@@ -504,6 +552,7 @@
             "ended_ns": 9960000000
           },
           "end_ns": 9958000000,
+          "invalid": [],
           "valid": true,
           "out_of_envelope": false,
           "judged": true,
@@ -518,18 +567,20 @@
             "fired_ns": 10478000000,
             "delay_ns": 518000000,
             "range_after": [
-              7.153926665592891e-05,
-              9.246028985643306e-05,
-              8.202561886294646e-05,
-              5.223259602171737e-05,
-              1.1428053868556276e-05,
-              6.960330417804528e-06
+              7.15447546171255e-05,
+              9.245013461267604e-05,
+              8.203488593272468e-05,
+              5.22412439636355e-05,
+              1.1420728010413939e-05,
+              6.960728834659591e-06
             ],
             "stays_within": true,
             "passed": true
           }
         },
         {
+          "set": "unloaded",
+          "index": 9,
           "name": "staging/reach_away",
           "describe": "every joint 0.25 rad (0.0625 m) away from mid-range",
           "legs": [
@@ -551,6 +602,7 @@
             "ended_ns": 9460000000
           },
           "end_ns": 9458000000,
+          "invalid": [],
           "valid": true,
           "out_of_envelope": false,
           "judged": true,
@@ -565,18 +617,20 @@
             "fired_ns": 9976000000,
             "delay_ns": 516000000,
             "range_after": [
-              7.074864483902488e-05,
-              9.418541000982827e-05,
-              5.850918508709668e-05,
-              2.956351039795635e-05,
-              1.010881502860883e-05,
-              4.225513515976331e-06
+              7.074761183467615e-05,
+              9.418522896709192e-05,
+              5.850934542017683e-05,
+              2.9562952196471315e-05,
+              1.0106884738902977e-05,
+              4.225621105469202e-06
             ],
             "stays_within": true,
             "passed": true
           }
         },
         {
+          "set": "unloaded",
+          "index": 10,
           "name": "staging/out_and_back",
           "describe": "every joint 0.4 rad (0.1 m) out and back over 3 s",
           "legs": [
@@ -598,6 +652,7 @@
             "ended_ns": 11960000000
           },
           "end_ns": 11958000000,
+          "invalid": [],
           "valid": true,
           "out_of_envelope": false,
           "judged": true,
@@ -612,18 +667,20 @@
             "fired_ns": 12472000000,
             "delay_ns": 512000000,
             "range_after": [
-              6.982354862206108e-05,
-              9.301062938948945e-05,
-              6.485347341911307e-05,
-              4.102416034079681e-05,
-              1.01279683231148e-05,
-              6.709427327278306e-06
+              6.982096262309057e-05,
+              9.300733092665325e-05,
+              6.485638690190143e-05,
+              4.102914378112388e-05,
+              1.0126441401858699e-05,
+              6.709722594866463e-06
             ],
             "stays_within": true,
             "passed": true
           }
         },
         {
+          "set": "unloaded",
+          "index": 11,
           "name": "staging/out_and_back_fast",
           "describe": "every joint 0.15 rad out and back, at half the limits",
           "legs": [
@@ -645,6 +702,7 @@
             "ended_ns": 9460000000
           },
           "end_ns": 9458000000,
+          "invalid": [],
           "valid": true,
           "out_of_envelope": false,
           "judged": true,
@@ -659,18 +717,20 @@
             "fired_ns": 10016000000,
             "delay_ns": 556000000,
             "range_after": [
-              5.585228844706691e-05,
-              6.282334867258044e-05,
-              9.532406541001848e-05,
-              7.29157224368393e-05,
-              2.5566055428694057e-05,
-              8.10933350470222e-06
+              5.585210228975512e-05,
+              6.282094794141102e-05,
+              9.532280389734638e-05,
+              7.290713491414635e-05,
+              2.555966473538618e-05,
+              8.109671815637043e-06
             ],
             "stays_within": true,
             "passed": true
           }
         },
         {
+          "set": "unloaded",
+          "index": 12,
           "name": "staging/slow_creep",
           "describe": "every joint 0.01 rad (2.5 mm) over 5 s",
           "legs": [
@@ -692,6 +752,7 @@
             "ended_ns": 12960000000
           },
           "end_ns": 12958000000,
+          "invalid": [],
           "valid": true,
           "out_of_envelope": true,
           "judged": false,
@@ -706,18 +767,20 @@
             "fired_ns": 13340000000,
             "delay_ns": 380000000,
             "range_after": [
-              6.2723396681008126e-06,
-              6.712223786564664e-06,
-              3.2714051858562243e-06,
-              1.996493087297324e-06,
-              1.1681474312297269e-06,
-              1.4615423984398745e-06
+              6.272338549440093e-06,
+              6.712222575977478e-06,
+              3.271406597171733e-06,
+              1.9964967190588823e-06,
+              1.1681296507859429e-06,
+              1.4615418382213363e-06
             ],
             "stays_within": true,
             "passed": true
           }
         },
         {
+          "set": "unloaded",
+          "index": 13,
           "name": "staging/pause",
           "describe": "every joint 0.2 rad, a 0.5 s pause, then 0.2 rad more",
           "legs": [
@@ -763,6 +826,7 @@
             "ended_ns": 10460000000
           },
           "end_ns": 10458000000,
+          "invalid": [],
           "valid": true,
           "out_of_envelope": false,
           "judged": true,
@@ -777,18 +841,20 @@
             "fired_ns": 11032000000,
             "delay_ns": 572000000,
             "range_after": [
-              5.7900926727860735e-05,
-              2.5284927676061386e-05,
-              9.448350224472435e-05,
-              7.141873759142214e-05,
-              2.1435736099029157e-05,
-              7.641336527752784e-06
+              5.790575131547904e-05,
+              2.5285396187513243e-05,
+              9.448720738758354e-05,
+              7.141959951706411e-05,
+              2.143390588571492e-05,
+              7.641991327300701e-06
             ],
             "stays_within": true,
             "passed": true
           }
         },
         {
+          "set": "unloaded",
+          "index": 14,
           "name": "staging/single_first",
           "describe": "j2n6s200_joint_1 alone 0.4 rad (0.1 m) out and back",
           "legs": [
@@ -810,6 +876,7 @@
             "ended_ns": 11960000000
           },
           "end_ns": 11958000000,
+          "invalid": [],
           "valid": true,
           "out_of_envelope": false,
           "judged": true,
@@ -824,18 +891,20 @@
             "fired_ns": 12448000000,
             "delay_ns": 488000000,
             "range_after": [
-              9.094249880936545e-05,
-              2.5156461147979314e-05,
-              2.3578057718687262e-05,
-              4.652289729190073e-05,
-              3.3566476558277714e-06,
-              4.086591784968618e-06
+              9.094585454461068e-05,
+              2.515808637237882e-05,
+              2.3580207213491633e-05,
+              4.6515450732087515e-05,
+              3.352534283518338e-06,
+              4.086631689270703e-06
             ],
             "stays_within": true,
             "passed": true
           }
         },
         {
+          "set": "unloaded",
+          "index": 15,
           "name": "staging/single_last",
           "describe": "j2n6s200_joint_6 alone 0.4 rad out and back",
           "legs": [
@@ -857,6 +926,7 @@
             "ended_ns": 10960000000
           },
           "end_ns": 10958000000,
+          "invalid": [],
           "valid": true,
           "out_of_envelope": false,
           "judged": true,
@@ -871,18 +941,20 @@
             "fired_ns": 11378000000,
             "delay_ns": 418000000,
             "range_after": [
-              1.085275750289938e-05,
-              2.0838343629314693e-05,
-              2.7906330409166458e-05,
-              2.6728830830435868e-05,
-              2.7746986310361876e-05,
-              8.854049889261972e-05
+              1.0852841018760273e-05,
+              2.08384109123827e-05,
+              2.7906471019356616e-05,
+              2.6729187083240902e-05,
+              2.7746766736225226e-05,
+              8.854052627182973e-05
             ],
             "stays_within": true,
             "passed": true
           }
         },
         {
+          "set": "unloaded",
+          "index": 16,
           "name": "above_plate/reach_toward_middle",
           "describe": "every joint 0.4 rad (0.1 m) toward mid-range",
           "legs": [
@@ -904,6 +976,7 @@
             "ended_ns": 7902000000
           },
           "end_ns": 7900000000,
+          "invalid": [],
           "valid": true,
           "out_of_envelope": false,
           "judged": true,
@@ -918,18 +991,20 @@
             "fired_ns": 8420000000,
             "delay_ns": 518000000,
             "range_after": [
-              2.8534542905855886e-05,
-              7.173081610378773e-05,
-              9.554364752561995e-05,
-              3.611771232847616e-05,
-              2.6683675611538504e-05,
-              4.5177187160128085e-06
+              2.85462814564319e-05,
+              7.172070706218392e-05,
+              9.555269916461384e-05,
+              3.6104832781269636e-05,
+              2.66855092281304e-05,
+              4.518305587009053e-06
             ],
             "stays_within": true,
             "passed": true
           }
         },
         {
+          "set": "unloaded",
+          "index": 17,
           "name": "above_plate/reach_away",
           "describe": "every joint 0.25 rad (0.0625 m) away from mid-range",
           "legs": [
@@ -951,6 +1026,7 @@
             "ended_ns": 7402000000
           },
           "end_ns": 7400000000,
+          "invalid": [],
           "valid": true,
           "out_of_envelope": false,
           "judged": true,
@@ -965,18 +1041,20 @@
             "fired_ns": 7962000000,
             "delay_ns": 560000000,
             "range_after": [
-              9.433765410360451e-05,
-              5.041070341915699e-05,
-              1.9992685382108633e-05,
-              6.562162200296484e-06,
-              8.781478846753288e-06,
-              3.625961470632433e-06
+              9.43373803363734e-05,
+              5.041199145328079e-05,
+              1.9993442877064282e-05,
+              6.562494291983967e-06,
+              8.782134266027697e-06,
+              3.6259290965290347e-06
             ],
             "stays_within": true,
             "passed": true
           }
         },
         {
+          "set": "unloaded",
+          "index": 18,
           "name": "above_plate/out_and_back",
           "describe": "every joint 0.4 rad (0.1 m) out and back over 3 s",
           "legs": [
@@ -998,6 +1076,7 @@
             "ended_ns": 9902000000
           },
           "end_ns": 9900000000,
+          "invalid": [],
           "valid": true,
           "out_of_envelope": false,
           "judged": true,
@@ -1012,18 +1091,20 @@
             "fired_ns": 10442000000,
             "delay_ns": 540000000,
             "range_after": [
-              9.321967112541074e-05,
-              5.474606012212391e-05,
-              4.251353722284357e-05,
-              1.7845985777142914e-05,
-              1.2613313794984649e-05,
-              1.974218713396425e-06
+              9.322026239644288e-05,
+              5.474643112357569e-05,
+              4.251260114784827e-05,
+              1.784538849136652e-05,
+              1.2613263439265054e-05,
+              1.974185150022123e-06
             ],
             "stays_within": true,
             "passed": true
           }
         },
         {
+          "set": "unloaded",
+          "index": 19,
           "name": "above_plate/out_and_back_fast",
           "describe": "every joint 0.15 rad out and back, at half the limits",
           "legs": [
@@ -1045,6 +1126,7 @@
             "ended_ns": 7402000000
           },
           "end_ns": 7400000000,
+          "invalid": [],
           "valid": true,
           "out_of_envelope": false,
           "judged": true,
@@ -1059,18 +1141,20 @@
             "fired_ns": 7996000000,
             "delay_ns": 594000000,
             "range_after": [
-              9.551001188157215e-05,
-              3.143449485243366e-05,
-              5.373852805745649e-05,
-              6.898467644234074e-06,
-              1.9109209538070715e-05,
-              1.232031701103864e-06
+              9.551052647749358e-05,
+              3.143541544670114e-05,
+              5.373800088559477e-05,
+              6.899777895696957e-06,
+              1.9109483661239324e-05,
+              1.232023816299943e-06
             ],
             "stays_within": true,
             "passed": true
           }
         },
         {
+          "set": "unloaded",
+          "index": 20,
           "name": "above_plate/slow_creep",
           "describe": "every joint 0.01 rad (2.5 mm) over 5 s",
           "legs": [
@@ -1092,6 +1176,7 @@
             "ended_ns": 10902000000
           },
           "end_ns": 10900000000,
+          "invalid": [],
           "valid": true,
           "out_of_envelope": true,
           "judged": false,
@@ -1106,18 +1191,20 @@
             "fired_ns": 11282000000,
             "delay_ns": 380000000,
             "range_after": [
-              6.8737114382599884e-06,
-              6.753500160439074e-06,
-              2.8760433450347733e-06,
-              1.6377621872010195e-06,
-              1.1746190213823837e-06,
-              1.4946913990954158e-06
+              6.873711558164075e-06,
+              6.753500200851192e-06,
+              2.876042226152009e-06,
+              1.6377601284034426e-06,
+              1.1746189452210842e-06,
+              1.4946914026481295e-06
             ],
             "stays_within": true,
             "passed": true
           }
         },
         {
+          "set": "unloaded",
+          "index": 21,
           "name": "above_plate/pause",
           "describe": "every joint 0.2 rad, a 0.5 s pause, then 0.2 rad more",
           "legs": [
@@ -1163,6 +1250,7 @@
             "ended_ns": 8402000000
           },
           "end_ns": 8400000000,
+          "invalid": [],
           "valid": true,
           "out_of_envelope": false,
           "judged": true,
@@ -1177,18 +1265,20 @@
             "fired_ns": 8980000000,
             "delay_ns": 578000000,
             "range_after": [
-              1.6486034619678236e-05,
-              2.2138079533107202e-05,
-              9.355910622099728e-05,
-              1.6261416414309338e-05,
-              2.387251911617483e-05,
-              4.721098309623528e-06
+              1.649342057685743e-05,
+              2.2140866645425916e-05,
+              9.356366534252203e-05,
+              1.6261263668049253e-05,
+              2.3873715840672105e-05,
+              4.721938701379713e-06
             ],
             "stays_within": true,
             "passed": true
           }
         },
         {
+          "set": "unloaded",
+          "index": 22,
           "name": "above_plate/single_first",
           "describe": "j2n6s200_joint_1 alone 0.4 rad (0.1 m) out and back",
           "legs": [
@@ -1210,6 +1300,7 @@
             "ended_ns": 9902000000
           },
           "end_ns": 9900000000,
+          "invalid": [],
           "valid": true,
           "out_of_envelope": false,
           "judged": true,
@@ -1224,18 +1315,20 @@
             "fired_ns": 10448000000,
             "delay_ns": 546000000,
             "range_after": [
-              9.383724809808314e-05,
-              2.312332703091613e-07,
-              2.506206260965982e-06,
-              2.51325391360524e-05,
-              1.1360774569979526e-06,
-              4.677480432757619e-06
+              9.383933259465849e-05,
+              2.3026472106835172e-07,
+              2.5053678651687505e-06,
+              2.5130551600582862e-05,
+              1.135814492903009e-06,
+              4.677438336653239e-06
             ],
             "stays_within": true,
             "passed": true
           }
         },
         {
+          "set": "unloaded",
+          "index": 23,
           "name": "above_plate/single_last",
           "describe": "j2n6s200_joint_6 alone 0.4 rad out and back",
           "legs": [
@@ -1257,6 +1350,7 @@
             "ended_ns": 8902000000
           },
           "end_ns": 8900000000,
+          "invalid": [],
           "valid": true,
           "out_of_envelope": false,
           "judged": true,
@@ -1271,18 +1365,20 @@
             "fired_ns": 9320000000,
             "delay_ns": 418000000,
             "range_after": [
-              3.3861278661895255e-05,
-              2.1212596683639617e-05,
-              2.1669609544749946e-05,
-              1.1538671884636642e-06,
-              2.947698329625048e-05,
-              8.844375395611337e-05
+              3.386142425920724e-05,
+              2.1212705507256402e-05,
+              2.166952843918324e-05,
+              1.153704033640679e-06,
+              2.9477088641316485e-05,
+              8.844378747596693e-05
             ],
             "stays_within": true,
             "passed": true
           }
         },
         {
+          "set": "unloaded",
+          "index": 24,
           "name": "stow/reach_toward_middle",
           "describe": "every joint 0.4 rad (0.1 m) toward mid-range",
           "legs": [
@@ -1304,6 +1400,7 @@
             "ended_ns": 6006000000
           },
           "end_ns": 6004000000,
+          "invalid": [],
           "valid": true,
           "out_of_envelope": false,
           "judged": true,
@@ -1318,18 +1415,20 @@
             "fired_ns": 6546000000,
             "delay_ns": 540000000,
             "range_after": [
-              9.494539231158505e-05,
-              8.41263741109266e-05,
-              2.9863172920752135e-05,
-              2.2401999942189832e-05,
-              2.7819713429466653e-05,
-              1.4205217864216024e-06
+              9.49481571503874e-05,
+              8.412226605525319e-05,
+              2.9868778549602126e-05,
+              2.2399892461333337e-05,
+              2.7823923444136867e-05,
+              1.420746331248779e-06
             ],
             "stays_within": true,
             "passed": true
           }
         },
         {
+          "set": "unloaded",
+          "index": 25,
           "name": "stow/reach_away",
           "describe": "every joint 0.25 rad (0.0625 m) away from mid-range",
           "legs": [
@@ -1351,6 +1450,7 @@
             "ended_ns": 5506000000
           },
           "end_ns": 5504000000,
+          "invalid": [],
           "valid": true,
           "out_of_envelope": false,
           "judged": true,
@@ -1365,18 +1465,20 @@
             "fired_ns": 6066000000,
             "delay_ns": 560000000,
             "range_after": [
-              9.569638965123417e-05,
-              8.177144727206098e-05,
-              1.3062495006432862e-05,
-              5.054054299513666e-06,
-              3.582934932376547e-06,
-              2.0623858070223378e-06
+              9.569730691016964e-05,
+              8.177208394899438e-05,
+              1.3060821461241545e-05,
+              5.053950932421003e-06,
+              3.582847257845717e-06,
+              2.0623811480824372e-06
             ],
             "stays_within": true,
             "passed": true
           }
         },
         {
+          "set": "unloaded",
+          "index": 26,
           "name": "stow/out_and_back",
           "describe": "every joint 0.4 rad (0.1 m) out and back over 3 s",
           "legs": [
@@ -1398,6 +1500,7 @@
             "ended_ns": 8006000000
           },
           "end_ns": 8004000000,
+          "invalid": [],
           "valid": true,
           "out_of_envelope": false,
           "judged": true,
@@ -1412,18 +1515,20 @@
             "fired_ns": 8564000000,
             "delay_ns": 558000000,
             "range_after": [
-              9.335759306572378e-05,
-              8.300403689842639e-05,
-              1.9381873641088898e-05,
-              8.41727286138294e-06,
-              1.3066175112014244e-05,
-              1.4529498697513077e-06
+              9.335858160453014e-05,
+              8.300407438177615e-05,
+              1.938196600126396e-05,
+              8.417077045574928e-06,
+              1.3066777529824325e-05,
+              1.4529647471839269e-06
             ],
             "stays_within": true,
             "passed": true
           }
         },
         {
+          "set": "unloaded",
+          "index": 27,
           "name": "stow/out_and_back_fast",
           "describe": "every joint 0.15 rad out and back, at half the limits",
           "legs": [
@@ -1445,6 +1550,7 @@
             "ended_ns": 5506000000
           },
           "end_ns": 5504000000,
+          "invalid": [],
           "valid": true,
           "out_of_envelope": false,
           "judged": true,
@@ -1459,18 +1565,20 @@
             "fired_ns": 6120000000,
             "delay_ns": 614000000,
             "range_after": [
-              9.292309959363365e-05,
-              7.554709636981016e-05,
-              3.338257271201517e-05,
-              6.684172732196458e-06,
-              1.6213086066974025e-05,
-              1.0964548140535157e-06
+              9.292435984487035e-05,
+              7.554725916181226e-05,
+              3.3382232328571515e-05,
+              6.684442104720745e-06,
+              1.6212660420400482e-05,
+              1.0965282526420594e-06
             ],
             "stays_within": true,
             "passed": true
           }
         },
         {
+          "set": "unloaded",
+          "index": 28,
           "name": "stow/slow_creep",
           "describe": "every joint 0.01 rad (2.5 mm) over 5 s",
           "legs": [
@@ -1492,6 +1600,7 @@
             "ended_ns": 9006000000
           },
           "end_ns": 9004000000,
+          "invalid": [],
           "valid": true,
           "out_of_envelope": true,
           "judged": false,
@@ -1506,18 +1615,20 @@
             "fired_ns": 9386000000,
             "delay_ns": 380000000,
             "range_after": [
-              7.495272106305961e-06,
-              7.492997030400517e-06,
-              2.217812948901443e-06,
-              2.485204260604945e-06,
-              1.2043334229328018e-06,
-              1.3719934042200066e-06
+              7.495272434709932e-06,
+              7.492997012636948e-06,
+              2.217812808957831e-06,
+              2.485203773883171e-06,
+              1.2043227444191729e-06,
+              1.3719929534694586e-06
             ],
             "stays_within": true,
             "passed": true
           }
         },
         {
+          "set": "unloaded",
+          "index": 29,
           "name": "stow/pause",
           "describe": "every joint 0.2 rad, a 0.5 s pause, then 0.2 rad more",
           "legs": [
@@ -1563,6 +1674,7 @@
             "ended_ns": 6506000000
           },
           "end_ns": 6504000000,
+          "invalid": [],
           "valid": true,
           "out_of_envelope": false,
           "judged": true,
@@ -1577,18 +1689,20 @@
             "fired_ns": 7084000000,
             "delay_ns": 578000000,
             "range_after": [
-              9.302003176347995e-05,
-              6.764922015101149e-05,
-              5.326436959163239e-05,
-              1.8250135116471e-05,
-              4.265281110882313e-05,
-              1.797262687563972e-06
+              9.302143852152334e-05,
+              6.764696890648736e-05,
+              5.3266108555938274e-05,
+              1.8251143988567975e-05,
+              4.265123400037929e-05,
+              1.7973795864989484e-06
             ],
             "stays_within": true,
             "passed": true
           }
         },
         {
+          "set": "unloaded",
+          "index": 30,
           "name": "stow/single_first",
           "describe": "j2n6s200_joint_1 alone 0.4 rad (0.1 m) out and back",
           "legs": [
@@ -1610,6 +1724,7 @@
             "ended_ns": 8006000000
           },
           "end_ns": 8004000000,
+          "invalid": [],
           "valid": true,
           "out_of_envelope": false,
           "judged": true,
@@ -1624,18 +1739,20 @@
             "fired_ns": 8564000000,
             "delay_ns": 558000000,
             "range_after": [
-              9.460376409742288e-05,
-              2.5140173027793367e-06,
-              9.74300623290958e-07,
-              8.861618630451318e-06,
-              6.181509335706492e-06,
-              2.2819592184752935e-06
+              9.460489875379174e-05,
+              2.514084414872997e-06,
+              9.740731101159916e-07,
+              8.861182532626799e-06,
+              6.181039955366341e-06,
+              2.2819585407951593e-06
             ],
             "stays_within": true,
             "passed": true
           }
         },
         {
+          "set": "unloaded",
+          "index": 31,
           "name": "stow/single_last",
           "describe": "j2n6s200_joint_6 alone 0.4 rad out and back",
           "legs": [
@@ -1657,6 +1774,7 @@
             "ended_ns": 7006000000
           },
           "end_ns": 7004000000,
+          "invalid": [],
           "valid": true,
           "out_of_envelope": false,
           "judged": true,
@@ -1671,12 +1789,12 @@
             "fired_ns": 7424000000,
             "delay_ns": 418000000,
             "range_after": [
-              2.1505825198664397e-05,
-              4.8768152089984085e-06,
-              7.76285937048593e-06,
-              6.354950322329245e-05,
-              2.8064382104425745e-05,
-              8.787351583805503e-05
+              2.1505943183619536e-05,
+              4.87682150840385e-06,
+              7.76284291914564e-06,
+              6.354959359278212e-05,
+              2.806421515261226e-05,
+              8.787352954486849e-05
             ],
             "stays_within": true,
             "passed": true

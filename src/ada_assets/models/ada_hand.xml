@@ -3,7 +3,7 @@
      Start at a keyframe (resting, staging, above_plate, stow): MuJoCo's default state,
      every joint at zero, puts the arm outside its joint limits. -->
 <mujoco model="ada_hand">
-  <compiler angle="radian" meshdir="assets/"/>
+  <compiler angle="radian" meshdir="assets"/>
 
   <option impratio="10" integrator="implicitfast" cone="elliptic"/>
 
@@ -224,7 +224,7 @@
                         </body>
                       </body>
                       <frame pos="0.0165 0 0.0011" quat="0.5 -0.5 0.5 -0.5">
-                        <body name="camera/camera_base" gravcomp="1">
+                        <body name="camera/camera_base" childclass="main" gravcomp="1">
                           <inertial pos="-0.0024 0.0047 0.0115" quat="-0.0172869 0.706847 0.0190039 0.7069" mass="0.008" diaginertia="6.9433e-06 6.7478e-06 9.34949e-07"/>
                           <geom class="camera/camera_visual" material="camera/cam_abs_black" mesh="camera/nano_arm_mount"/>
                           <geom class="camera/camera_collision" mesh="camera/nano_arm_mount"/>
@@ -291,11 +291,11 @@
   </contact>
 
   <tendon>
-    <fixed name="finger_1_tendon" damping="1.56">
+    <fixed name="finger_1_tendon" damping="1.56" springlength="0">
       <joint joint="j2n6s200_joint_finger_1" coef="1"/>
       <joint joint="j2n6s200_joint_finger_tip_1" coef="0.5"/>
     </fixed>
-    <fixed name="finger_2_tendon" damping="1.56">
+    <fixed name="finger_2_tendon" damping="1.56" springlength="0">
       <joint joint="j2n6s200_joint_finger_2" coef="1"/>
       <joint joint="j2n6s200_joint_finger_tip_2" coef="0.5"/>
     </fixed>

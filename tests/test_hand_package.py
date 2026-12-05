@@ -133,7 +133,8 @@ def _run(directory: Path) -> dict:
     with RobotContext(description, runtime) as ctx:
         open_opening = float(ctx.observe(opening).readings[0].value[0])
         at_start = touching(ctx)
-        execution = ctx.submit(GripperCommand(gripper=hand.gripper, opening=0.0))
+        # The close is checked against the scene; the fingers are meant to touch the cylinder.
+        execution = ctx.grip(GripperCommand(gripper=hand.gripper, opening=0.0), allow=("cylinder",))
         ticks = 0
         while not execution.done and ticks < DEADLINE_TICKS:
             ctx.step()

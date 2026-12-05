@@ -3,7 +3,7 @@
      Start at a keyframe (resting, staging, above_plate, stow): MuJoCo's default state,
      every joint at zero, puts the arm outside its joint limits. -->
 <mujoco model="ada">
-  <compiler angle="radian" meshdir="assets/"/>
+  <compiler angle="radian" meshdir="assets"/>
 
   <option impratio="10" integrator="implicitfast" cone="elliptic"/>
 
@@ -252,7 +252,7 @@
                         </body>
                       </body>
                       <frame pos="0.0165 0 0.0011" quat="0.5 -0.5 0.5 -0.5">
-                        <body name="camera/camera_base" gravcomp="1">
+                        <body name="camera/camera_base" childclass="main" gravcomp="1">
                           <inertial pos="-0.0024 0.0047 0.0115" quat="-0.0172869 0.706847 0.0190039 0.7069" mass="0.008" diaginertia="6.9433e-06 6.7478e-06 9.34949e-07"/>
                           <geom class="camera/camera_visual" material="camera/cam_abs_black" mesh="camera/nano_arm_mount"/>
                           <geom class="camera/camera_collision" mesh="camera/nano_arm_mount"/>
@@ -295,7 +295,7 @@
                         </body>
                       </frame>
                       <frame pos="-0.00225 0 -0.159" quat="0 1 0 0">
-                        <body name="articutool/fork_base" gravcomp="1">
+                        <body name="articutool/fork_base" childclass="main" gravcomp="1">
                           <inertial pos="0 0 0" quat="0.513968 0.490653 -0.499086 0.495994" mass="0.056" diaginertia="7.69793e-05 6.23053e-05 2.36854e-05"/>
                           <geom class="articutool/articutool_visual" material="articutool/abs_black" mesh="articutool/handle_kg2"/>
                           <geom class="articutool/articutool_collision" mesh="articutool/handle_kg2"/>
@@ -369,6 +369,13 @@
     <exclude body1="j2n6s200_link_base" body2="j2n6s200_link_1"/>
     <exclude body1="j2n6s200_link_1" body2="j2n6s200_link_2"/>
     <exclude body1="j2n6s200_link_2" body2="j2n6s200_link_3"/>
+    <exclude body1="j2n6s200_link_3" body2="j2n6s200_link_4"/>
+    <exclude body1="j2n6s200_link_4" body2="j2n6s200_link_5"/>
+    <exclude body1="j2n6s200_link_5" body2="j2n6s200_link_6"/>
+    <exclude body1="j2n6s200_link_6" body2="j2n6s200_link_finger_1"/>
+    <exclude body1="j2n6s200_link_6" body2="j2n6s200_link_finger_2"/>
+    <exclude body1="j2n6s200_link_finger_1" body2="j2n6s200_link_finger_tip_1"/>
+    <exclude body1="j2n6s200_link_finger_2" body2="j2n6s200_link_finger_tip_2"/>
     <exclude body1="j2n6s200_link_2" body2="articutool/fork_base"/>
     <exclude body1="j2n6s200_link_2" body2="articutool/atool_handle_cover"/>
     <exclude body1="j2n6s200_link_2" body2="articutool/atool_electronics"/>
@@ -378,7 +385,6 @@
     <exclude body1="j2n6s200_link_2" body2="articutool/atool_ft_adapter"/>
     <exclude body1="j2n6s200_link_2" body2="articutool/atool_ft"/>
     <exclude body1="j2n6s200_link_2" body2="articutool/fork_tine"/>
-    <exclude body1="j2n6s200_link_3" body2="j2n6s200_link_4"/>
     <exclude body1="j2n6s200_link_3" body2="articutool/fork_base"/>
     <exclude body1="j2n6s200_link_3" body2="articutool/atool_handle_cover"/>
     <exclude body1="j2n6s200_link_3" body2="articutool/atool_electronics"/>
@@ -388,7 +394,6 @@
     <exclude body1="j2n6s200_link_3" body2="articutool/atool_ft_adapter"/>
     <exclude body1="j2n6s200_link_3" body2="articutool/atool_ft"/>
     <exclude body1="j2n6s200_link_3" body2="articutool/fork_tine"/>
-    <exclude body1="j2n6s200_link_4" body2="j2n6s200_link_5"/>
     <exclude body1="j2n6s200_link_4" body2="articutool/fork_base"/>
     <exclude body1="j2n6s200_link_4" body2="articutool/atool_handle_cover"/>
     <exclude body1="j2n6s200_link_4" body2="articutool/atool_electronics"/>
@@ -398,7 +403,6 @@
     <exclude body1="j2n6s200_link_4" body2="articutool/atool_ft_adapter"/>
     <exclude body1="j2n6s200_link_4" body2="articutool/atool_ft"/>
     <exclude body1="j2n6s200_link_4" body2="articutool/fork_tine"/>
-    <exclude body1="j2n6s200_link_5" body2="j2n6s200_link_6"/>
     <exclude body1="j2n6s200_link_5" body2="articutool/fork_base"/>
     <exclude body1="j2n6s200_link_5" body2="articutool/atool_handle_cover"/>
     <exclude body1="j2n6s200_link_5" body2="articutool/atool_electronics"/>
@@ -408,8 +412,6 @@
     <exclude body1="j2n6s200_link_5" body2="articutool/atool_ft_adapter"/>
     <exclude body1="j2n6s200_link_5" body2="articutool/atool_ft"/>
     <exclude body1="j2n6s200_link_5" body2="articutool/fork_tine"/>
-    <exclude body1="j2n6s200_link_6" body2="j2n6s200_link_finger_1"/>
-    <exclude body1="j2n6s200_link_6" body2="j2n6s200_link_finger_2"/>
     <exclude body1="j2n6s200_link_6" body2="articutool/fork_base"/>
     <exclude body1="j2n6s200_link_6" body2="articutool/atool_handle_cover"/>
     <exclude body1="j2n6s200_link_6" body2="articutool/atool_electronics"/>
@@ -419,7 +421,6 @@
     <exclude body1="j2n6s200_link_6" body2="articutool/atool_ft_adapter"/>
     <exclude body1="j2n6s200_link_6" body2="articutool/atool_ft"/>
     <exclude body1="j2n6s200_link_6" body2="articutool/fork_tine"/>
-    <exclude body1="j2n6s200_link_finger_1" body2="j2n6s200_link_finger_tip_1"/>
     <exclude body1="j2n6s200_link_finger_1" body2="articutool/fork_base"/>
     <exclude body1="j2n6s200_link_finger_1" body2="articutool/atool_handle_cover"/>
     <exclude body1="j2n6s200_link_finger_1" body2="articutool/atool_electronics"/>
@@ -438,7 +439,6 @@
     <exclude body1="j2n6s200_link_finger_tip_1" body2="articutool/atool_ft_adapter"/>
     <exclude body1="j2n6s200_link_finger_tip_1" body2="articutool/atool_ft"/>
     <exclude body1="j2n6s200_link_finger_tip_1" body2="articutool/fork_tine"/>
-    <exclude body1="j2n6s200_link_finger_2" body2="j2n6s200_link_finger_tip_2"/>
     <exclude body1="j2n6s200_link_finger_2" body2="articutool/fork_base"/>
     <exclude body1="j2n6s200_link_finger_2" body2="articutool/atool_handle_cover"/>
     <exclude body1="j2n6s200_link_finger_2" body2="articutool/atool_electronics"/>
@@ -460,11 +460,11 @@
   </contact>
 
   <tendon>
-    <fixed name="finger_1_tendon" damping="1.56">
+    <fixed name="finger_1_tendon" damping="1.56" springlength="0">
       <joint joint="j2n6s200_joint_finger_1" coef="1"/>
       <joint joint="j2n6s200_joint_finger_tip_1" coef="0.5"/>
     </fixed>
-    <fixed name="finger_2_tendon" damping="1.56">
+    <fixed name="finger_2_tendon" damping="1.56" springlength="0">
       <joint joint="j2n6s200_joint_finger_2" coef="1"/>
       <joint joint="j2n6s200_joint_finger_tip_2" coef="0.5"/>
     </fixed>

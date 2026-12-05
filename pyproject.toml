@@ -11,10 +11,11 @@ license = "MIT"
 authors = [
     {name = "Siddhartha Srinivasa", email = "siddhartha.srinivasa@gmail.com"},
 ]
-requires-python = ">=3.10"
+requires-python = ">=3.11"
 dependencies = [
-    # 3.14 is the MuJoCo ssrobot requires exactly; the lockfile below tests that version.
-    "mujoco>=3.14",
+    # 4.0.1 is the MuJoCo ssrobot requires exactly (personalrobotics/ada_assets#51); it fixes
+    # 4.0.0's sparse-Cholesky solver bug and requires Python 3.11. The lockfile tests it.
+    "mujoco>=4.0.1",
 ]
 
 [tool.hatch.metadata]
@@ -39,14 +40,14 @@ select = ["F", "E", "W", "I"]
 [dependency-groups]
 # The bare-hand package's test opens it with ssrobot's MujocoRuntime and grasps with
 # sstsr's JACO2 hand. Both are test fixtures only, never runtime dependencies. ssrobot is
-# not on an index, so it is pinned to a commit, and it needs Python 3.11.
+# not on an index, so it is pinned to a commit.
 dev = [
     "pytest",
     "ruff",
     "sstsr==4.5.0",
-    "ssrobot @ git+https://github.com/personalrobotics/ssrobot@e1761b1ec61896652577c9ae44c07c5f4a11a282 ; python_full_version >= '3.11'",
+    "ssrobot[mujoco] @ git+https://github.com/personalrobotics/ssrobot@f0827bff1bc3a0fcec6c252cae0834cb6d986274",
 ]
 
 [tool.uv]
 # Develop and test against the exact MuJoCo ssrobot pins, so CI checks what ssrobot runs.
-constraint-dependencies = ["mujoco==3.14.0"]
+constraint-dependencies = ["mujoco==4.0.1"]

@@ -31,9 +31,11 @@ completion = { goal_tolerance = 0.01, stall_delta = 0.00015625, stall_dwell_ns =
 # an out-and-back and a pause, need at most 88 ms; the slow creep is valid but outside
 # the measurement envelope, so it is not judged. MuJoCo source's values; the hardware
 # is unmeasured. Evidence: evidence/ada_hand-mujoco-rest.json
-# (sha256 dc0580d22b346812a9291388091ae54ec69de32a2e0e84307452f1d182136597),
+# (sha256 0effa7ab3dac6dfb0833630d38423856ee97f42321f8bf7c97989317cee02e17),
 # written by ssrobot's scripts/calibrate_rest.py --robot ada_hand at ssrobot
-# c5c0d4040c73 on this repository at 794631b98691, 30 of 30 judged trials passing.
+# f0827bff1bc3 on this repository at f3309573fc9f, on MuJoCo 4.0.1, 30 of 30 judged trials
+# passing. Every trial comes to rest at the same delay as on MuJoCo 3.14.0 (ssrobot
+# b120b4efab29, #51).
 [[rest]]
 channel = "arm_q"
-criteria = { max_gap_ns = 2000000, dwell_ns = 370000000, variation = [9.587379924285257e-05, 9.587379924285257e-05, 9.587379924285257e-05, 9.587379924285257e-05, 9.587379924285257e-05, 9.587379924285257e-05], source = "MuJoCo source's values: variation declared per joint ([9.587379924285257e-05, 9.587379924285257e-05, 9.587379924285257e-05, 9.587379924285257e-05, 9.587379924285257e-05, 9.587379924285257e-05]), the bound on what counts as still; dwell one tick longer than the longest interval that looked still and then moved, 368000000 ns, judged from each trajectory's end; measured by ssrobot scripts/calibrate_rest.py at ssrobot c5c0d4040c73 on personalrobotics/ada_assets@794631b98691; the hardware is unmeasured; evidence/ada_hand-mujoco-rest.json sha256 dc0580d22b346812a9291388091ae54ec69de32a2e0e84307452f1d182136597" }
+criteria = { max_gap_ns = 2000000, dwell_ns = 370000000, variation = [9.587379924285257e-05, 9.587379924285257e-05, 9.587379924285257e-05, 9.587379924285257e-05, 9.587379924285257e-05, 9.587379924285257e-05], source = "MuJoCo source's values: variation declared per joint ([9.587379924285257e-05, 9.587379924285257e-05, 9.587379924285257e-05, 9.587379924285257e-05, 9.587379924285257e-05, 9.587379924285257e-05]), the bound on what counts as still; dwell one tick longer than the longest interval that looked still and then moved, 368000000 ns, judged from each trajectory's end; measured by ssrobot scripts/calibrate_rest.py at ssrobot f0827bff1bc3 on personalrobotics/ada_assets@f3309573fc9f (MuJoCo 4.0.1); the hardware is unmeasured; evidence/ada_hand-mujoco-rest.json sha256 0effa7ab3dac6dfb0833630d38423856ee97f42321f8bf7c97989317cee02e17" }

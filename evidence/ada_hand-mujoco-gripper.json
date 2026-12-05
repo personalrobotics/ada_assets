@@ -1,31 +1,31 @@
 {
   "robot": "ada_hand",
   "provenance": {
-    "ssrobot_commit": "90676c05772488c1448decfc20a23ddab0adf9e1",
+    "ssrobot_commit": "f0827bff1bc3a0fcec6c252cae0834cb6d986274",
     "ssrobot_clean": true,
     "script": "scripts/calibrate_gripper.py",
     "command": [
       "python",
       "scripts/calibrate_gripper.py",
       "--out",
-      "artifacts/calibrate-gripper-ada",
+      "runs/20261205T161353Z-mj4-ada-calibration/gripper-ada_hand",
       "--robot",
       "ada_hand",
       "--commit",
-      "ada_hand=2d8f7972920e4369933065e9131b22dcd5858f2e"
+      "f3309573fc9fd2e83f0d00197f972da930e341ea"
     ],
     "python": "3.14.7",
     "platform": "macOS-26.6.2-arm64-arm-64bit-Mach-O",
     "machine": "arm64",
-    "mujoco": "3.14.0",
+    "mujoco": "4.0.1",
     "package": {
       "robot": "ada_hand",
       "repository": "personalrobotics/ada_assets",
-      "commit": "2d8f7972920e4369933065e9131b22dcd5858f2e",
-      "pinned": true,
-      "archive_sha256": "356fb893bd64392f496081382731c25d11c2526c63f0cfac5f70a62de73e6502",
+      "commit": "f3309573fc9fd2e83f0d00197f972da930e341ea",
+      "pinned": false,
+      "archive_sha256": "530beb8d0879872bf2678051e3504587f05eff013eafa86e73d5865dac3c4532",
       "package_root": "src/ada_assets/models",
-      "fingerprint": "3c782b4e34ec3da78dad18f77bc73c659af0c8d6155703259eca85180fe38fde"
+      "fingerprint": "b85614e24ec37431acdb9f02f2f338de119b06b514e6785ac385e29b5bd0bd5f"
     }
   },
   "procedure": {
@@ -77,15 +77,15 @@
         "settle_ns": 4682000000,
         "raw_positions": [
           1.3499999929879352,
-          1.4006713506860967e-08,
-          1.3499999929879352,
-          1.400671359644905e-08
+          1.4006713501179206e-08,
+          1.349999992987935,
+          1.4006713866608038e-08
         ],
         "positions": [
           1.3499999929879352,
-          1.4006713506860967e-08,
-          1.3499999929879352,
-          1.400671359644905e-08
+          1.4006713501179206e-08,
+          1.349999992987935,
+          1.4006713866608038e-08
         ],
         "clamped": [],
         "first_contact": null
@@ -94,34 +94,34 @@
         "opening": 1.0,
         "state": "succeeded",
         "termination": "reached_target",
-        "final_opening": 0.9904477375729641,
+        "final_opening": 0.9904477375729648,
         "command_ns": 1190000000,
         "settled": true,
         "settle_ns": 818000000,
         "raw_positions": [
-          5.4820280672972064e-12,
-          -1.0825158789602569e-11,
-          5.462468868187398e-12,
-          -1.0788582369586425e-11
+          5.482020106799818e-12,
+          -1.0825142933836812e-11,
+          5.4624634573870946e-12,
+          -1.0788570422356278e-11
         ],
         "positions": [
-          5.4820280672972064e-12,
+          5.482020106799818e-12,
           0.0,
-          5.462468868187398e-12,
+          5.4624634573870946e-12,
           0.0
         ],
         "clamped": [
           {
             "joint": "j2n6s200_joint_finger_tip_1",
-            "raw": -1.0825158789602569e-11,
+            "raw": -1.0825142933836812e-11,
             "bound": 0.0,
-            "excess": 1.0825158789602569e-11
+            "excess": 1.0825142933836812e-11
           },
           {
             "joint": "j2n6s200_joint_finger_tip_2",
-            "raw": -1.0788582369586425e-11,
+            "raw": -1.0788570422356278e-11,
             "bound": 0.0,
-            "excess": 1.0788582369586425e-11
+            "excess": 1.0788570422356278e-11
           }
         ],
         "first_contact": null
@@ -130,51 +130,51 @@
         "opening": 0.0,
         "state": "succeeded",
         "termination": "reached_target",
-        "final_opening": 0.009633692068547821,
+        "final_opening": 0.00963369206854774,
         "command_ns": 1188000000,
         "settled": true,
         "settle_ns": 4682000000,
         "raw_positions": [
           1.3499999929879352,
-          1.4006713506702923e-08,
-          1.3499999929879352,
-          1.4006713598753754e-08
+          1.4006713508859092e-08,
+          1.349999992987935,
+          1.4006713864090406e-08
         ],
         "positions": [
           1.3499999929879352,
-          1.4006713506702923e-08,
-          1.3499999929879352,
-          1.4006713598753754e-08
+          1.4006713508859092e-08,
+          1.349999992987935,
+          1.4006713864090406e-08
         ],
         "clamped": [],
         "first_contact": null
       },
       "open_positions": [
-        5.4820280672972064e-12,
+        5.482020106799818e-12,
         0.0,
-        5.462468868187398e-12,
+        5.4624634573870946e-12,
         0.0
       ],
       "closed_positions": [
         1.3499999929879352,
-        1.4006713506702923e-08,
-        1.3499999929879352,
-        1.4006713598753754e-08
+        1.4006713508859092e-08,
+        1.349999992987935,
+        1.4006713864090406e-08
       ],
       "clamped": [
         {
           "reading": "open",
           "joint": "j2n6s200_joint_finger_tip_1",
-          "raw": -1.0825158789602569e-11,
+          "raw": -1.0825142933836812e-11,
           "bound": 0.0,
-          "excess": 1.0825158789602569e-11
+          "excess": 1.0825142933836812e-11
         },
         {
           "reading": "open",
           "joint": "j2n6s200_joint_finger_tip_2",
-          "raw": -1.0788582369586425e-11,
+          "raw": -1.0788570422356278e-11,
           "bound": 0.0,
-          "excess": 1.0788582369586425e-11
+          "excess": 1.0788570422356278e-11
         }
       ],
       "declarable": {
@@ -184,5 +184,5 @@
   },
   "ok": true,
   "failures": [],
-  "result_sha256": "60345fbe562372e0e8d7fb0443f88deb4248712cb8c441bed38342b110e0e1f2"
+  "result_sha256": "053cf96474f6e68d56f5269b9c54cca643a729b7b6ecaf97901018bf86d47068"
 }

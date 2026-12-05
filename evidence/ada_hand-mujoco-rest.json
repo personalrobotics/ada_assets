@@ -1,16 +1,16 @@
 {
   "robot": "ada_hand",
   "provenance": {
-    "ssrobot_commit": "c5c0d4040c73cba5d6a6b7cda32b27e971e7d713",
+    "ssrobot_commit": "f0827bff1bc3a0fcec6c252cae0834cb6d986274",
     "ssrobot_clean": true,
     "script": "scripts/calibrate_rest.py",
     "repository": "personalrobotics/ada_assets",
-    "commit": "794631b98691dad990974b8bb241fc832d25c142",
-    "archive_sha256": "802fd2bdb7eb4d38c92619f6d8497fac655855d42e1693231d6cc16c9b2805b3",
+    "commit": "f3309573fc9fd2e83f0d00197f972da930e341ea",
+    "archive_sha256": "530beb8d0879872bf2678051e3504587f05eff013eafa86e73d5865dac3c4532",
     "python": "3.14.7",
     "platform": "macOS-26.6.2-arm64-arm-64bit-Mach-O",
     "machine": "arm64",
-    "mujoco": "3.14.0",
+    "mujoco": "4.0.1",
     "numpy": "2.5.3",
     "numpy_blas": {
       "name": "accelerate",
@@ -50,7 +50,7 @@
           9.587379924285257e-05,
           9.587379924285257e-05
         ],
-        "source": "MuJoCo source's values: variation declared per joint ([9.587379924285257e-05, 9.587379924285257e-05, 9.587379924285257e-05, 9.587379924285257e-05, 9.587379924285257e-05, 9.587379924285257e-05]), the bound on what counts as still; dwell one tick longer than the longest interval that looked still and then moved, 368000000 ns, judged from each trajectory's end; measured by ssrobot scripts/calibrate_rest.py at ssrobot 8711dd8bf5bd on personalrobotics/ada_assets@8ddf90643bd1; the hardware is unmeasured; evidence/ada_hand-mujoco-rest.json sha256 65a9494032daa5454a442b1baef20db7c4b1b3e947a6e17119223e418933d1dc"
+        "source": "MuJoCo source's values: variation declared per joint ([9.587379924285257e-05, 9.587379924285257e-05, 9.587379924285257e-05, 9.587379924285257e-05, 9.587379924285257e-05, 9.587379924285257e-05]), the bound on what counts as still; dwell one tick longer than the longest interval that looked still and then moved, 368000000 ns, judged from each trajectory's end; measured by ssrobot scripts/calibrate_rest.py at ssrobot c5c0d4040c73 on personalrobotics/ada_assets@794631b98691; the hardware is unmeasured; evidence/ada_hand-mujoco-rest.json sha256 dc0580d22b346812a9291388091ae54ec69de32a2e0e84307452f1d182136597"
       },
       "criteria": {
         "max_gap_ns": 2000000,
@@ -63,7 +63,7 @@
           9.587379924285257e-05,
           9.587379924285257e-05
         ],
-        "source": "MuJoCo source's values: variation declared per joint ([9.587379924285257e-05, 9.587379924285257e-05, 9.587379924285257e-05, 9.587379924285257e-05, 9.587379924285257e-05, 9.587379924285257e-05]), the bound on what counts as still; dwell one tick longer than the longest interval that looked still and then moved, 368000000 ns, judged from each trajectory's end; measured by ssrobot scripts/calibrate_rest.py at ssrobot c5c0d4040c73 on personalrobotics/ada_assets@794631b98691; the hardware is unmeasured"
+        "source": "MuJoCo source's values: variation declared per joint ([9.587379924285257e-05, 9.587379924285257e-05, 9.587379924285257e-05, 9.587379924285257e-05, 9.587379924285257e-05, 9.587379924285257e-05]), the bound on what counts as still; dwell one tick longer than the longest interval that looked still and then moved, 368000000 ns, judged from each trajectory's end; measured by ssrobot scripts/calibrate_rest.py at ssrobot f0827bff1bc3 on personalrobotics/ada_assets@f3309573fc9f; the hardware is unmeasured"
       },
       "longest_false_still": {
         "span_ns": 368000000,
@@ -160,7 +160,7 @@
               6.1754534608216e-05,
               7.530395029764492e-06,
               4.903182876603296e-06,
-              3.837827351804712e-06,
+              3.8378273517908346e-06,
               3.114629405498448e-07
             ],
             "stays_within": true,
@@ -208,9 +208,9 @@
             "range_after": [
               9.331429610082154e-05,
               7.985116386066693e-05,
-              2.785677925554175e-07,
+              2.785677924999064e-07,
               7.886295696479806e-07,
-              2.1170156144778574e-06,
+              2.117015614366835e-06,
               8.734612766403416e-08
             ],
             "stays_within": true,
@@ -311,7 +311,7 @@
               2.801119823314657e-07,
               9.904952671391243e-07,
               2.340871968264935e-06,
-              3.338058228719021e-07
+              3.338058227608798e-07
             ],
             "stays_within": true,
             "passed": true
@@ -356,12 +356,12 @@
             "fired_ns": 7374000000,
             "delay_ns": 372000000,
             "range_after": [
-              7.729361133357315e-06,
-              7.313353048488125e-06,
-              2.6291984373538746e-06,
-              2.346664096819495e-06,
-              1.6750172616153414e-06,
-              1.6041517880704959e-06
+              7.729361150898839e-06,
+              7.313353037829984e-06,
+              2.6291984399628987e-06,
+              2.346664081720462e-06,
+              1.6750172707746813e-06,
+              1.6041517889586743e-06
             ],
             "stays_within": true,
             "passed": true
@@ -431,11 +431,11 @@
             "delay_ns": 598000000,
             "range_after": [
               9.413503344202212e-05,
-              5.5401161294987844e-05,
+              5.5401161294543755e-05,
               7.584832741547309e-06,
               4.179100443479911e-06,
-              3.832603231002096e-06,
-              2.6092455746029586e-07
+              3.8326032309882185e-06,
+              2.609245574047847e-07
             ],
             "stays_within": true,
             "passed": true
@@ -482,9 +482,9 @@
             "range_after": [
               9.497217508980249e-05,
               1.1397839561055889e-08,
-              3.80026656254806e-08,
+              3.8002665680991754e-08,
               9.421979800805502e-07,
-              6.718672033723116e-07,
+              6.718672034278228e-07,
               5.159274263366598e-08
             ],
             "stays_within": true,
@@ -580,7 +580,7 @@
             "fired_ns": 10516000000,
             "delay_ns": 522000000,
             "range_after": [
-              9.320342781338198e-05,
+              9.320342781360402e-05,
               5.668804398162308e-05,
               6.541293995399045e-05,
               3.9374046659546025e-05,
@@ -634,7 +634,7 @@
               9.197114420711472e-05,
               4.9226311464423134e-05,
               3.336399662678957e-05,
-              5.298860433544661e-06,
+              5.29886043398875e-06,
               2.7816664518454104e-06
             ],
             "stays_within": true,
@@ -682,7 +682,7 @@
             "range_after": [
               9.49456138550353e-05,
               9.545197642424341e-05,
-              6.437135614056899e-05,
+              6.437135614145717e-05,
               4.4673808226036726e-05,
               6.401212303774884e-06,
               2.6805335766599825e-06
@@ -734,7 +734,7 @@
               8.938160542015794e-05,
               7.812451282429578e-05,
               5.225673807629505e-05,
-              7.831830711957366e-06,
+              7.831830712401455e-06,
               3.74226285604351e-06
             ],
             "stays_within": true,
@@ -854,8 +854,8 @@
             "fired_ns": 11050000000,
             "delay_ns": 556000000,
             "range_after": [
-              9.486759136079215e-05,
-              3.993412070268931e-05,
+              9.48675913605701e-05,
+              3.9934120701801135e-05,
               7.275526451522296e-05,
               4.240354685336456e-05,
               5.530719506818826e-06,
@@ -906,10 +906,10 @@
             "range_after": [
               9.512025717839379e-05,
               1.0661965974101406e-05,
-              9.350694743837096e-06,
+              9.350694744725274e-06,
               4.2578404785942325e-05,
               9.951313778788773e-06,
-              2.9390350895219797e-06
+              2.939035089299935e-06
             ],
             "stays_within": true,
             "passed": true
@@ -1059,7 +1059,7 @@
               1.0199031318824936e-05,
               7.0822444508955584e-06,
               5.100987172657057e-06,
-              5.040799346822666e-07
+              5.040799342381774e-07
             ],
             "stays_within": true,
             "passed": true
@@ -1206,7 +1206,7 @@
             "range_after": [
               7.297391440452827e-06,
               6.759038172265974e-06,
-              3.227302874497795e-06,
+              3.2273028742757504e-06,
               1.999208201652891e-06,
               1.385849049739818e-06,
               1.6078788429574331e-06
@@ -1479,10 +1479,10 @@
             "delay_ns": 562000000,
             "range_after": [
               9.562757780501308e-05,
-              7.884002343550023e-05,
+              7.884002343594432e-05,
               7.818300828410507e-07,
               2.9180911731430115e-06,
-              6.657655603099777e-07,
+              6.657655603169166e-07,
               1.6950525472125832e-07
             ],
             "stays_within": true,
@@ -1629,8 +1629,8 @@
             "delay_ns": 372000000,
             "range_after": [
               7.752878304012611e-06,
-              7.353840162149794e-06,
-              2.4726621058457354e-06,
+              7.353840162593883e-06,
+              2.4726621057902243e-06,
               2.6325126118997844e-06,
               1.4582568179100086e-06,
               1.6082818228291273e-06
@@ -1703,7 +1703,7 @@
             "delay_ns": 588000000,
             "range_after": [
               9.298200634977327e-05,
-              6.626458431036042e-05,
+              6.626458431080451e-05,
               5.764974225441755e-06,
               8.551992051852864e-06,
               3.671273187788593e-06,
@@ -1753,10 +1753,10 @@
             "delay_ns": 560000000,
             "range_after": [
               9.365067267652627e-05,
-              1.9754059352727893e-06,
+              1.9754059348287e-06,
               1.430508766053773e-06,
               3.0344581394281533e-06,
-              1.217069970249618e-06,
+              1.2170699702773735e-06,
               4.4279654609624686e-07
             ],
             "stays_within": true,
@@ -1803,7 +1803,7 @@
             "delay_ns": 418000000,
             "range_after": [
               3.85919701439974e-06,
-              8.461152778416192e-07,
+              8.461152782857084e-07,
               5.101330483037181e-07,
               7.092054135515724e-06,
               9.912536005352024e-07,
@@ -1834,9 +1834,9 @@
           ],
           "execution": {
             "state": "succeeded",
-            "ended_ns": 57112000000
+            "ended_ns": 55826000000
           },
-          "end_ns": 57110000000,
+          "end_ns": 55824000000,
           "payload": {
             "lift": {
               "height": 0.1,
@@ -1853,33 +1853,33 @@
               0.9626727732169441
             ],
             "object_at_standoff": [
-              0.3082198150294444,
-              -0.6416325428565233,
-              0.7948909699801575,
-              0.27066749004852564,
-              0.00023254807600366304,
-              -0.0002166975632866539,
-              0.9626728461914712
+              0.308218884463838,
+              -0.6416291416615901,
+              0.7948911007148679,
+              0.270667609133761,
+              0.000217341492258623,
+              -0.00019138498687441504,
+              0.9626728216275114
             ],
-            "approach_error": 5.961418593931259e-16,
+            "approach_error": 4.672804878722116e-16,
             "object_approached": [
-              0.3082177700585787,
-              -0.641629798359808,
-              0.794891114065184,
-              0.2706672452816207,
-              0.0002098947627881063,
-              -0.00019920634645667311,
-              0.9626729239947907
+              0.3082136847783127,
+              -0.6416326119602694,
+              0.794891098956229,
+              0.27066740603135225,
+              0.00018347426512280697,
+              -0.00023098793682765998,
+              0.9626728770948244
             ],
             "close": "reached_target",
             "object_gripped": [
-              0.32154648458402457,
-              -0.6274698834275215,
-              0.7970597987287726,
-              0.29779062483979196,
-              0.0688330393074812,
-              0.11925642016136957,
-              0.9446484333907058
+              0.32165557335088957,
+              -0.6274624836422144,
+              0.7971428083581618,
+              0.28741856753074846,
+              0.0723070005914306,
+              0.12437725435834827,
+              0.9469385213953024
             ],
             "lift_plan": "succeeded",
             "lift_diagnostics": [
@@ -1889,8 +1889,8 @@
               }
             ],
             "lift_execution": "succeeded",
-            "object_raised_m": 0.09151933742331209,
-            "object_raised_to_m": 0.8885791361520847,
+            "object_raised_m": 0.09149898854160421,
+            "object_raised_to_m": 0.888641796899766,
             "lift_violation": null,
             "settle": {
               "evidence": "PRIVILEGED CALIBRATION EVIDENCE: the simulator's pose of the held object, observed to decide when the grip has settled before the attachment's reference is reset. It establishes loaded arm-rest criteria; it is not a runtime gripper-rest event.",
@@ -1902,28 +1902,28 @@
                 "source": "calibrate_rest.py: 1% of MujocoRuntime's attachment tolerances over 0.5 s"
               },
               "outcome": "at_rest",
-              "started_ns": 11718000000,
-              "ended_ns": 53110000000,
+              "started_ns": 11820000000,
+              "ended_ns": 51824000000,
               "violation_while_settling": {
-                "stamp_ns": 11784000000,
-                "position_error_m": 0.002940051328567627,
-                "rotation_error_rad": 0.10004068777166308
+                "stamp_ns": 11880000000,
+                "position_error_m": 0.0030650650355872225,
+                "rotation_error_rad": 0.10015731375791835
               },
-              "object_raised_m": 0.07989801343481129
+              "object_raised_m": 0.08017573759935248
             }
           },
           "validation": {
             "valid": true,
             "checks": 201,
-            "validator": "sscbirrt 3.15.0 native",
+            "validator": "sscbirrt 4.0.0 native",
             "policy": "Valid at states at most 0.05 apart (Euclidean, joint space, to a relative 1e-09) along each raw-linear motion, endpoints included; nothing is claimed between them. No collision clearance is added.",
             "witness": null
           },
           "objects": {
             "cylinder": [
-              0.34017769808833637,
-              -0.6068401881250147,
-              0.8746644727066107
+              0.34022535100909046,
+              -0.6068454833090428,
+              0.8750111487902401
             ]
           },
           "violations": {
@@ -1935,21 +1935,21 @@
           "judged": true,
           "longest_false_still": {
             "span_ns": 82000000,
-            "from_ns": 57330000000,
-            "to_ns": 57412000000
+            "from_ns": 56044000000,
+            "to_ns": 56126000000
           },
           "check": {
             "outcome": "at_rest",
-            "watched_from_ns": 57112000000,
-            "fired_ns": 57702000000,
+            "watched_from_ns": 55826000000,
+            "fired_ns": 56416000000,
             "delay_ns": 590000000,
             "range_after": [
-              9.388029296708567e-05,
-              5.5670490864301314e-05,
-              4.294136168958573e-05,
-              2.9904937774105633e-05,
-              1.7889329600340176e-05,
-              1.1978527219014268e-06
+              9.387493517065693e-05,
+              5.56465706180731e-05,
+              4.292473829137222e-05,
+              2.9896582094401936e-05,
+              1.7795321950675458e-05,
+              1.1635141978771912e-06
             ],
             "stays_within": true,
             "passed": true
@@ -1976,9 +1976,9 @@
           ],
           "execution": {
             "state": "succeeded",
-            "ended_ns": 60112000000
+            "ended_ns": 58826000000
           },
-          "end_ns": 60110000000,
+          "end_ns": 58824000000,
           "payload": {
             "lift": {
               "height": 0.1,
@@ -1995,33 +1995,33 @@
               0.9626727732169441
             ],
             "object_at_standoff": [
-              0.3082198150294444,
-              -0.6416325428565233,
-              0.7948909699801575,
-              0.27066749004852564,
-              0.00023254807600366304,
-              -0.0002166975632866539,
-              0.9626728461914712
+              0.308218884463838,
+              -0.6416291416615901,
+              0.7948911007148679,
+              0.270667609133761,
+              0.000217341492258623,
+              -0.00019138498687441504,
+              0.9626728216275114
             ],
-            "approach_error": 5.961418593931259e-16,
+            "approach_error": 4.672804878722116e-16,
             "object_approached": [
-              0.3082177700585787,
-              -0.641629798359808,
-              0.794891114065184,
-              0.2706672452816207,
-              0.0002098947627881063,
-              -0.00019920634645667311,
-              0.9626729239947907
+              0.3082136847783127,
+              -0.6416326119602694,
+              0.794891098956229,
+              0.27066740603135225,
+              0.00018347426512280697,
+              -0.00023098793682765998,
+              0.9626728770948244
             ],
             "close": "reached_target",
             "object_gripped": [
-              0.32154648458402457,
-              -0.6274698834275215,
-              0.7970597987287726,
-              0.29779062483979196,
-              0.0688330393074812,
-              0.11925642016136957,
-              0.9446484333907058
+              0.32165557335088957,
+              -0.6274624836422144,
+              0.7971428083581618,
+              0.28741856753074846,
+              0.0723070005914306,
+              0.12437725435834827,
+              0.9469385213953024
             ],
             "lift_plan": "succeeded",
             "lift_diagnostics": [
@@ -2031,8 +2031,8 @@
               }
             ],
             "lift_execution": "succeeded",
-            "object_raised_m": 0.09151933742331209,
-            "object_raised_to_m": 0.8885791361520847,
+            "object_raised_m": 0.09149898854160421,
+            "object_raised_to_m": 0.888641796899766,
             "lift_violation": null,
             "settle": {
               "evidence": "PRIVILEGED CALIBRATION EVIDENCE: the simulator's pose of the held object, observed to decide when the grip has settled before the attachment's reference is reset. It establishes loaded arm-rest criteria; it is not a runtime gripper-rest event.",
@@ -2044,28 +2044,28 @@
                 "source": "calibrate_rest.py: 1% of MujocoRuntime's attachment tolerances over 0.5 s"
               },
               "outcome": "at_rest",
-              "started_ns": 11718000000,
-              "ended_ns": 53110000000,
+              "started_ns": 11820000000,
+              "ended_ns": 51824000000,
               "violation_while_settling": {
-                "stamp_ns": 11784000000,
-                "position_error_m": 0.002940051328567627,
-                "rotation_error_rad": 0.10004068777166308
+                "stamp_ns": 11880000000,
+                "position_error_m": 0.0030650650355872225,
+                "rotation_error_rad": 0.10015731375791835
               },
-              "object_raised_m": 0.07989801343481129
+              "object_raised_m": 0.08017573759935248
             }
           },
           "validation": {
             "valid": true,
             "checks": 501,
-            "validator": "sscbirrt 3.15.0 native",
+            "validator": "sscbirrt 4.0.0 native",
             "policy": "Valid at states at most 0.05 apart (Euclidean, joint space, to a relative 1e-09) along each raw-linear motion, endpoints included; nothing is claimed between them. No collision clearance is added.",
             "witness": null
           },
           "objects": {
             "cylinder": [
-              0.3325800710400996,
-              -0.6090223931700968,
-              0.8870644098977369
+              0.33263050106011083,
+              -0.6090342015666881,
+              0.8874119154559881
             ]
           },
           "violations": {
@@ -2077,21 +2077,21 @@
           "judged": false,
           "longest_false_still": {
             "span_ns": 0,
-            "from_ns": 60114000000,
-            "to_ns": 60114000000
+            "from_ns": 58828000000,
+            "to_ns": 58828000000
           },
           "check": {
             "outcome": "at_rest",
-            "watched_from_ns": 60112000000,
-            "fired_ns": 60484000000,
+            "watched_from_ns": 58826000000,
+            "fired_ns": 59198000000,
             "delay_ns": 372000000,
             "range_after": [
-              5.068076941672217e-06,
-              4.455594663888007e-06,
-              2.1905416818235324e-06,
-              1.8864230169057805e-06,
-              1.3439484780608524e-06,
-              1.6723298879028903e-06
+              5.073068332528408e-06,
+              4.458049433608835e-06,
+              2.1725750847245706e-06,
+              1.884392431428239e-06,
+              1.3902407585142385e-06,
+              1.6794958206389765e-06
             ],
             "stays_within": true,
             "passed": true
@@ -2142,9 +2142,9 @@
           ],
           "execution": {
             "state": "succeeded",
-            "ended_ns": 57612000000
+            "ended_ns": 56326000000
           },
-          "end_ns": 57610000000,
+          "end_ns": 56324000000,
           "payload": {
             "lift": {
               "height": 0.1,
@@ -2161,33 +2161,33 @@
               0.9626727732169441
             ],
             "object_at_standoff": [
-              0.3082198150294444,
-              -0.6416325428565233,
-              0.7948909699801575,
-              0.27066749004852564,
-              0.00023254807600366304,
-              -0.0002166975632866539,
-              0.9626728461914712
+              0.308218884463838,
+              -0.6416291416615901,
+              0.7948911007148679,
+              0.270667609133761,
+              0.000217341492258623,
+              -0.00019138498687441504,
+              0.9626728216275114
             ],
-            "approach_error": 5.961418593931259e-16,
+            "approach_error": 4.672804878722116e-16,
             "object_approached": [
-              0.3082177700585787,
-              -0.641629798359808,
-              0.794891114065184,
-              0.2706672452816207,
-              0.0002098947627881063,
-              -0.00019920634645667311,
-              0.9626729239947907
+              0.3082136847783127,
+              -0.6416326119602694,
+              0.794891098956229,
+              0.27066740603135225,
+              0.00018347426512280697,
+              -0.00023098793682765998,
+              0.9626728770948244
             ],
             "close": "reached_target",
             "object_gripped": [
-              0.32154648458402457,
-              -0.6274698834275215,
-              0.7970597987287726,
-              0.29779062483979196,
-              0.0688330393074812,
-              0.11925642016136957,
-              0.9446484333907058
+              0.32165557335088957,
+              -0.6274624836422144,
+              0.7971428083581618,
+              0.28741856753074846,
+              0.0723070005914306,
+              0.12437725435834827,
+              0.9469385213953024
             ],
             "lift_plan": "succeeded",
             "lift_diagnostics": [
@@ -2197,8 +2197,8 @@
               }
             ],
             "lift_execution": "succeeded",
-            "object_raised_m": 0.09151933742331209,
-            "object_raised_to_m": 0.8885791361520847,
+            "object_raised_m": 0.09149898854160421,
+            "object_raised_to_m": 0.888641796899766,
             "lift_violation": null,
             "settle": {
               "evidence": "PRIVILEGED CALIBRATION EVIDENCE: the simulator's pose of the held object, observed to decide when the grip has settled before the attachment's reference is reset. It establishes loaded arm-rest criteria; it is not a runtime gripper-rest event.",
@@ -2210,28 +2210,28 @@
                 "source": "calibrate_rest.py: 1% of MujocoRuntime's attachment tolerances over 0.5 s"
               },
               "outcome": "at_rest",
-              "started_ns": 11718000000,
-              "ended_ns": 53110000000,
+              "started_ns": 11820000000,
+              "ended_ns": 51824000000,
               "violation_while_settling": {
-                "stamp_ns": 11784000000,
-                "position_error_m": 0.002940051328567627,
-                "rotation_error_rad": 0.10004068777166308
+                "stamp_ns": 11880000000,
+                "position_error_m": 0.0030650650355872225,
+                "rotation_error_rad": 0.10015731375791835
               },
-              "object_raised_m": 0.07989801343481129
+              "object_raised_m": 0.08017573759935248
             }
           },
           "validation": {
             "valid": true,
             "checks": 251,
-            "validator": "sscbirrt 3.15.0 native",
+            "validator": "sscbirrt 4.0.0 native",
             "policy": "Valid at states at most 0.05 apart (Euclidean, joint space, to a relative 1e-09) along each raw-linear motion, endpoints included; nothing is claimed between them. No collision clearance is added.",
             "witness": null
           },
           "objects": {
             "cylinder": [
-              0.16643382759908307,
-              -0.584377311404278,
-              1.1230101409172135
+              0.16671674842084552,
+              -0.5843159599764922,
+              1.123372105754792
             ]
           },
           "violations": {
@@ -2243,21 +2243,21 @@
           "judged": true,
           "longest_false_still": {
             "span_ns": 86000000,
-            "from_ns": 57796000000,
-            "to_ns": 57882000000
+            "from_ns": 56510000000,
+            "to_ns": 56596000000
           },
           "check": {
             "outcome": "at_rest",
-            "watched_from_ns": 57612000000,
-            "fired_ns": 58168000000,
+            "watched_from_ns": 56326000000,
+            "fired_ns": 56882000000,
             "delay_ns": 556000000,
             "range_after": [
-              5.79866597050227e-05,
-              9.199670557524797e-05,
-              4.552392822398943e-05,
-              1.4869174323806078e-05,
-              8.524162438572347e-06,
-              1.5817441956222922e-06
+              5.80242877541437e-05,
+              9.200496310235451e-05,
+              4.55272001582685e-05,
+              1.4870170218728163e-05,
+              8.53571884018578e-06,
+              1.6158123088416687e-06
             ],
             "stays_within": true,
             "passed": true
